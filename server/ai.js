@@ -277,9 +277,10 @@ function offlineAnswer(question, refs) {
   // 关联章节汇总
   const chapters = [...new Set(refs.map(q => q.chapter).filter(Boolean))];
   const pages = [...new Set(refs.map(q => q.sourcePage).filter(Boolean))].sort((a, b) => a - b);
+  const hasSource = pages.length > 0;
   const summary = points.length
-    ? `根据课件原文，关于「${question.replace(/[？?]/g, '')}」可归纳为以下 ${points.length} 个要点：`
-    : `课件题库中暂未检索到与「${question}」直接对应的内容，建议换个说法或参考相关章节练习。`;
+    ? `${hasSource?'根据课件原文':'根据题库内容'}，关于「${question.replace(/[？?]/g, '')}」可归纳为以下 ${points.length} 个要点：`
+    : `题库中暂未检索到与「${question}」直接对应的内容，建议换个说法或参考相关章节练习。`;
   return {
     summary,
     points,
@@ -287,14 +288,14 @@ function offlineAnswer(question, refs) {
     pages,
     refs: refs.slice(0, 4).map(q => ({ question: q.question, page: q.sourcePage, chapter: q.chapter, doc: 'IPD考试.pdf' })),
     engine: 'offline',
-    warning: '未配置大模型密钥，答案由课件原文检索归纳生成，已标注出处页码。配置 LLM_API_KEY 后可切换真模型生成更自然的回答。'
+    warning: hasSource?'未配置大模型密钥，答案由课件原文检索归纳生成，已标注出处页码。配置 LLM_API_KEY 后可切换真模型生成更自然的回答。':'未配置大模型密钥，答案由题库内容归纳生成；其中部分题目无原文出处（管理员录入），故未标注页码。'
   };
 }
 const QA_SYSTEM = `你是企业 IPD3.0 培训的知识问答助手。只依据提供的《IPD3.0》课件原文事实回答，不得杜撰课件没有的内容。
 要求：用中文、专业有条理、分点作答；先给一句话结论，再列 3-5 个要点，每点尽量标注依据页码；语气简洁清晰。
 返回严格 JSON：{"summary":"一句话结论","points":[{"text":"要点内容","page":数字或null}],"chapters":["相关章节"]}，不要 markdown 代码块。`;
 async function llmAnswer(question, refs) {
-  const context = refs.map(q => `【第${q.sourcePage}页·${q.chapter}】题干：${q.question}\n解析：${cleanFact(q.explanation)}`).join('\n');
+  const context = refs.map(q => `【${q.sourcePage?('第'+q.sourcePage+'页·'+(q.chapter||'综合')):'管理员录入·无原文出处'}】题干：${q.question}\n解析：${cleanFact(q.explanation)}`).join('\n');
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), CFG.timeout);
   try {
@@ -302,7 +303,7 @@ async function llmAnswer(question, refs) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${CFG.apiKey}` },
       body: JSON.stringify({ model: CFG.model, temperature: 0.35,
-        messages: [{ role: 'system', content: QA_SYSTEM }, { role: 'user', content: `问题：${question}\n\n课件原文事实：\n${context}` }] }),
+        messages: [{ role: 'system', content: QA_SYSTEM }, { role: 'user', content: `问题：${question}\n\n题库事实（部分无原文出处，不得为其编造页码）：\n${context}` }] }),
       signal: ctrl.signal,
     });
     if (!resp.ok) throw new Error(`模型接口 ${resp.status}`);
@@ -314,7 +315,7 @@ async function llmAnswer(question, refs) {
       text: String(p.text || '').trim(), page: Number(p.page) || null
     })).filter(p => p.text).slice(0, 6);
     return {
-      summary: String(obj.summary || '').trim() || '根据课件原文，要点如下：',
+      summary: String(obj.summary || '').trim() || '根据题库内容，要点如下：',
       points,
       chapters: Array.isArray(obj.chapters) ? obj.chapters.filter(Boolean).slice(0, 5) : [],
       pages: [...new Set(points.map(p => p.page).filter(Boolean))].sort((a, b) => a - b),

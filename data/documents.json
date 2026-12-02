@@ -1,37 +1,5 @@
 [
   {
-    "id": "DOC-MX5ERM24-ZJDD",
-    "name": "1",
-    "type": "paste",
-    "enabled": true,
-    "createdAt": "2026-12-02T00:49:21.004Z",
-    "createdBy": "u_wangwei",
-    "size": 11,
-    "updatedAt": "2026-12-02T01:00:00.898Z"
-  },
-  {
-    "id": "DOC-MWXCD37H-H1ZR",
-    "name": "AI智能体产业发展趋势及未来展望（阿里第一位）.pdf",
-    "type": "pdf",
-    "enabled": true,
-    "ocr": true,
-    "desc": "OCR 识别 17 页，共 13514 字",
-    "createdAt": "2026-11-26T09:19:54.749Z",
-    "createdBy": "u_wangwei",
-    "size": 13514
-  },
-  {
-    "id": "DOC-MWX967GK-3JFS",
-    "name": "251019-工业设计大会-新时代工业智能体探索实践-韩鹏（休息后第二位）.pdf",
-    "type": "pdf",
-    "enabled": true,
-    "ocr": true,
-    "desc": "OCR 识别 43 页，共 19525 字",
-    "createdAt": "2026-11-26T07:50:34.820Z",
-    "createdBy": "u_wangwei",
-    "size": 19525
-  },
-  {
     "id": "DOC-MWT18IJZ-KK6X",
     "name": "IPD新人培训FAQ.txt",
     "type": "txt",
@@ -50,5 +18,86 @@
     "createdAt": "2026-11-23T08:40:25.439Z",
     "createdBy": "system",
     "size": 57316
+  },
+  {
+    "id": "DOC-IPD-CORE-001",
+    "name": "IPD3.0核心思想与术语手册.pdf",
+    "type": "pdf",
+    "enabled": true,
+    "createdBy": "u_wangwei",
+    "size": 988,
+    "desc": "IPD3.0 五大核心思想、发展历程与关键术语，供 AI 出题与问答检索",
+    "createdAt": "2026-12-02T22:13:00.000Z"
+  },
+  {
+    "id": "DOC-IPD-DCP-002",
+    "name": "IPD决策评审DCP与GR评审指引.pdf",
+    "type": "pdf",
+    "enabled": true,
+    "createdBy": "u_wangwei",
+    "size": 787,
+    "desc": "IPMS 决策评审体系、GR 评审定位与表决机制、DCP 评审要点",
+    "createdAt": "2026-12-02T22:13:00.000Z"
+  },
+  {
+    "id": "DOC-IPD-ORG-003",
+    "name": "IPD组织结构与跨部门团队职责.pdf",
+    "type": "pdf",
+    "enabled": true,
+    "createdBy": "u_wangwei",
+    "size": 737,
+    "desc": "扫描版 PDF 经 OCR 逐页识别，IPD 组织结构与跨部门团队职责",
+    "ocr": true,
+    "createdAt": "2026-12-02T22:13:00.000Z"
+  },
+  {
+    "id": "DOC-PASTE-004",
+    "name": "IPD产品等级与平衡计分卡要点",
+    "type": "paste",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-12-02T22:16:00.000Z",
+    "desc": "手工粘贴：产品等级 T/S/A/B/C 划分、平衡计分卡四维度与考核指标",
+    "size": 465,
+    "enabled": true
+  },
+  {
+    "id": "DOC-PASTE-005",
+    "name": "IPMS流程目标与阶段演进",
+    "type": "paste",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-12-02T22:16:00.000Z",
+    "desc": "手工粘贴：IPMS 流程核心目标、1.0/2.0 阶段演进与上市操盘",
+    "size": 428,
+    "enabled": true
+  },
+  {
+    "id": "DOC-PASTE-006",
+    "name": "GR评审要素与裁剪规则",
+    "type": "paste",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-12-02T22:16:00.000Z",
+    "desc": "手工粘贴：GR 评审节点（GR3-GR7A）、评审要素与产品等级裁剪规则",
+    "size": 456,
+    "enabled": true
+  },
+  {
+    "id": "DOC-PASTE-007",
+    "name": "IPD关键术语速查（粘贴版）",
+    "type": "paste",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-12-02T22:16:00.000Z",
+    "desc": "手工粘贴：IPD/IPMS/IRB/PDT/LMT/TRG 等关键术语英文全称与定位",
+    "size": 565,
+    "enabled": true
+  },
+  {
+    "id": "DOC-PASTE-008",
+    "name": "IPD需求管理与变更控制",
+    "type": "paste",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-12-02T22:16:00.000Z",
+    "desc": "手工粘贴：需求管理、PCR 变更流程与评审异议升级机制",
+    "size": 409,
+    "enabled": true
   }
 ]

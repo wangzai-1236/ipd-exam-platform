@@ -1,5 +1,89 @@
 [
   {
+    "id": "REC-MX64TD13-01VY",
+    "userId": "u_leader",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "GS0018",
+        "question": "IPD 术语中，“EDCP”对应的中文全称是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": "C",
+        "right": false,
+        "explanation": "第4页术语表：EDCP = Early Decision Checkpoint = 早期决策评审点。",
+        "sourcePage": 4,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第4页课件：第4页术语表：EDCP = Early Decision Checkpoint = 早期决策评审点。",
+        "chapter": "术语与总览",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      }
+    ],
+    "createdAt": "2026-12-02T12:58:32.631Z"
+  },
+  {
+    "id": "REC-MX64HXBW-B40N",
+    "userId": "u_leader",
+    "mode": "practice",
+    "examId": null,
+    "source": "cards",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 2,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 1,
+    "rate": 100,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "Q0001",
+        "question": "IPD 的英文全称是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "A",
+        "right": true,
+        "explanation": "第3页术语表：IPD = Integrated Product Development = 集成产品开发；后三项分别是 IPMS、IRB、IPMT 的缩写。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "术语与定义\nROBAM老板1你的AI烹饪伙伴\n墨2489王伟\n术语\n英文全称\n中文全称\n名词解释\nIntegrated Product\n关于产品开发的一种理念与方法，它强调以市场需求作为产品开发的驱动力，将产品开发作为一项投资\nIPD\n集成产品开发\nDevelopment\n来管理。\nIntegrated Product Marketing\nIPMS\n集成产品市场营销服IPMS体系是围绕单产品项目，从产品的市场机会点生成到生命周期结束的全流程市场操盘管理体系。\nandSales&amp;Service\nIRB是IPD体系的重要组成部分，是公司技术、产品与解决方案的投资决策及全生命周期管理的最高决\nIRB\nInvestmentReviewBoard\n投资决策评审委员会\n策机构。\n是IPD体系中的产品投资决策评审机构，对各产品线运作进行指导和监控，并推动各产品线、研发、市\nIntegrated Portfolio\nIPMT\n集成组合管理团队\n场、销售、服务和供应链等部门全流程的协作，负责各产品线授权范围内的产品和解决方案的投资决策\nManagement Team\n和全生命周期管理。\nRAT\nRequirementAnalysisTeam\n需求分析团队\n深度挖掘并结构化市场需求，将模糊的用户诉求转化为可执行的产品需求，确保研发与市场\n制定产品线技术及市场发展的长期路标（Roadmap），明确未来3-5年的技术演进、产品迭亻\nRDT\nRoadmapDevelopmentTeam\n产品路标开发团队\n进入策略。\nSuper Product Development\n是IPD体系中的核心跨职能团队，负责从启动到产品生命周期的全流程端到端管理，确保产品在质量、\nSPDT\n超级产品开发团队\n开发质费Team\n成本、进度上达到最优平衡。\n发质\nCharter（项目任务\n项目任务书开发流程的执行运作团队，负责制定项目任务书，对产品开发的目标、范围、策略、关键里\nCDT\nCharterDevelopmentTeam\n书）开发团队\n程碑等进行明确和规划。\n是产品开发的具体实施团队，也是一个由各职能部门代表组成的跨部门团队，在项目开始时成立、产品\nPDT\nProduct Development Team\n产品开发团队\n上市或项目取消时解散。\n产品生命周期\n围绕产品生命周期进行执行的组织，通过协调研发、生产、营销、供应链等部门，确保产品在上市后到\nLMT\nLife Cycle Management Team\n管理团队\n退市的各个阶段实现价值最大化，同时控制成本与风险。\n由各领域技术专家组成，针对技术方案、设计文档等开展专业评审，提供专业支持，识别技术缺陷与风\nTRG\nTechnical ReviewGroup\n技术评审小组\n险。\n杭州老",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      }
+    ],
+    "createdAt": "2026-12-02T12:49:39.068Z"
+  },
+  {
     "id": "REC-MX5X5AXH-03WI",
     "userId": "u_chenligen",
     "mode": "practice",

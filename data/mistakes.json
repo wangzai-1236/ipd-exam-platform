@@ -1,5 +1,14 @@
 [
   {
+    "id": "MIS-MX64TD1M-A84O",
+    "userId": "u_leader",
+    "qid": "GS0018",
+    "cause": "concept",
+    "wrongCount": 1,
+    "lastWrong": "2026-12-02T12:58:32.631Z",
+    "mastered": false
+  },
+  {
     "id": "MIS-MX5X5AY6-L0RI",
     "userId": "u_chenligen",
     "qid": "Q0005",

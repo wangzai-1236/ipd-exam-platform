@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "type": "single",
+    "typeName": "单选",
+    "chapter": "术语与总览",
+    "question": "【测试】无出处题目占位验证",
+    "options": [
+      "A项",
+      "B项"
+    ],
+    "answer": "A",
+    "sourcePage": null,
+    "explanation": "管理员手工录入、无文件依据的测试题",
+    "author": "测试管理员",
+    "id": "Q0311",
+    "enabled": true,
+    "createdAt": "2026-12-02T13:36:20.534Z",
+    "deletedAt": "2026-12-02T13:36:22.802Z"
+  }
+]

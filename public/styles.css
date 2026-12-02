@@ -932,8 +932,8 @@ tbody tr:hover td{background:rgba(238,242,255,.45)}
 .csp-title{display:flex;align-items:center;gap:10px}
 .csp-ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:17px;color:#fff;background:linear-gradient(135deg,#7c9dff,#6d3fc9);box-shadow:0 4px 12px rgba(99,102,241,.28)}
 .csp-title b{display:block;font-size:14px;color:var(--ink)}
-.csp-title span{display:block;font-size:11px;color:var(--ink3);margin-top:2px}
-.csp-title b .csp-group-badge{display:inline-flex;align-items:center;vertical-align:middle;margin-left:8px;margin-top:0;padding:3px 11px;border-radius:12px;font-size:12px;font-weight:800;color:#fff;background:linear-gradient(135deg,#0ea5a4,#0891b2);box-shadow:0 3px 10px rgba(8,145,178,.26);letter-spacing:.2px}
+.csp-title span{display:block;font-size:11px;color:var(--ink3);margin-top:10px}
+.csp-title b .csp-group-badge{display:inline-flex;align-items:center;vertical-align:middle;margin-left:8px;margin-top:0;padding:3px 11px;border-radius:12px;font-size:12px;font-weight:800;color:#fff;background:linear-gradient(135deg,#fbbf24,#f59e0b);box-shadow:0 3px 10px rgba(245,158,11,.28);letter-spacing:.2px}
 .csp-stats{display:flex;gap:10px}
 .csp-stat{min-width:72px;text-align:center;background:rgba(238,242,255,.55);border:1px solid rgba(199,210,254,.5);border-radius:10px;padding:7px 12px}
 .csp-stat b{display:block;font-size:18px;font-weight:800;color:#4f46e5;line-height:1.15}
@@ -1992,6 +1992,17 @@ table.m-table{table-layout:fixed}
 .erp-cta b{font-size:14px;color:var(--ink);font-weight:800}
 .erp-cta span{display:block;font-size:10.5px;color:var(--ink3);margin-top:3px}
 .erp-cta .btn{padding:11px 24px;font-size:13px}
+/* 随机模拟卷：考前确认横条 */
+.erp-precheck{display:flex;align-items:center;gap:18px;background:linear-gradient(100deg,rgba(238,242,255,.82),rgba(245,243,255,.72));border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:0 4px 14px rgba(99,102,241,.05)}
+.epc-hd{display:flex;align-items:center;gap:10px;flex:none;padding-right:18px;border-right:1px solid rgba(99,102,241,.14)}
+.epc-ic{width:32px;height:32px;flex:none;border-radius:9px;display:grid;place-items:center;background:#fff;color:#4f46e5;box-shadow:0 3px 8px rgba(99,102,241,.1)}
+.epc-ic svg{width:18px;height:18px}
+.epc-hd b{display:block;font-size:12px;color:var(--ink);font-weight:800;white-space:nowrap}
+.epc-hd span{display:block;font-size:10px;color:var(--ink3);margin-top:2px;white-space:nowrap}
+.epc-items{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.epc-item{display:flex;align-items:center;gap:7px;font-size:11px;color:#4b5573;white-space:nowrap}
+.epc-dot{width:6px;height:6px;flex:none;border-radius:50%;background:linear-gradient(135deg,#7c9dff,#7c3aed);box-shadow:0 0 0 3px rgba(124,156,255,.16)}
+@media(max-width:1100px){.erp-precheck{flex-direction:column;align-items:flex-start;gap:10px}.epc-hd{border-right:none;padding-right:0}}
 
 /* 修正题型配额配色变量作用域：让进度条与图标共享同一组颜色 */
 .erp-quota.single{--c1:#4f46e5;--c2:#8b9dff}
@@ -2231,14 +2242,17 @@ table.m-table{table-layout:fixed}
 
 /* 知识管理 */
 .kn-layout{display:grid;grid-template-columns:320px 1fr;gap:14px;align-items:stretch}
-.kn-upload{padding:16px;display:flex;flex-direction:column}
+/* 提升左栏层级：让 ⓘ 提示框（伸出到两栏交界处）盖在右栏之上，不被知识文档列表遮挡 */
+.kn-upload{padding:16px;display:flex;flex-direction:column;position:relative;z-index:2}
 .kn-drop{border:1.5px dashed #b9c8ff;border-radius:12px;background:#f8faff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:26px 14px;cursor:pointer;transition:.15s;text-align:center;flex:1;min-height:120px}
 .kn-drop:hover{border-color:#7c9dff;background:#eef2ff}
 .kn-drop-ic{width:40px;height:40px;border-radius:12px;background:#e8edff;color:#4f46e5;display:grid;place-items:center;font-size:20px;font-weight:800}
 .kn-drop b{font-size:12px;color:var(--ink)}
 .kn-drop span:not(.kn-drop-ic){font-size:10px;color:var(--ink3)}
 .kn-note{font-size:10.5px;color:#9a3412;background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:9px 11px;line-height:1.6;margin-top:12px}
-.kn-list{padding:14px 16px;min-width:0}
+/* 纵向 flex：让底部分页被 margin-top:auto 推到面板最底部 */
+.kn-list{padding:14px 16px;min-width:0;display:flex;flex-direction:column}
+.kn-list .pg-wrap{margin-top:auto}
 .kn-chunk{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #f1f3fa;font-size:11.5px;line-height:1.7;color:var(--ink2)}
 .kn-chunk:last-child{border-bottom:none}
 .kn-chunk-n{flex:none;font-size:10px;font-weight:800;color:var(--blue);background:#eef1ff;border-radius:6px;padding:2px 7px;height:fit-content}
@@ -2325,9 +2339,14 @@ table.m-table{table-layout:fixed}
 
 /* ===== 知识管理重设计：KPI / 上传通道 / OCR进度 ===== */
 .kn-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
-.kn-kpi{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px 16px;box-shadow:var(--shadow)}
-.kn-kpi .kk-ic{width:40px;height:40px;flex:none;border-radius:11px;display:grid;place-items:center;font-size:19px;font-weight:800;color:#fff}
+/* 右上角淡彩渐变光晕，风格对齐每日一练 KPI 卡片 */
+.kn-kpi{--tint:#e8ecff;position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px 16px;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s}
+.kn-kpi:hover{transform:translateY(-3px)}
+.kn-kpi::after{content:"";position:absolute;right:-24px;top:-30px;width:76px;height:76px;border-radius:50%;background:radial-gradient(circle,var(--tint),transparent 70%);opacity:.9;pointer-events:none}
+.kn-kpi:nth-child(1){--tint:#e2e8ff}.kn-kpi:nth-child(2){--tint:#efe4ff}.kn-kpi:nth-child(3){--tint:#daf5f9}.kn-kpi:nth-child(4){--tint:#fff0d2}
+.kn-kpi .kk-ic{position:relative;z-index:1;width:40px;height:40px;flex:none;border-radius:11px;display:grid;place-items:center;font-size:19px;font-weight:800;color:#fff}
 .kk-blue{background:linear-gradient(135deg,#4f46e5,#7c8cf0)}.kk-violet{background:linear-gradient(135deg,#7c3aed,#a78bfa)}.kk-cyan{background:linear-gradient(135deg,#0891b2,#22d3ee)}.kk-amber{background:linear-gradient(135deg,#d97706,#fbbf24)}
+.kn-kpi>div:last-child{position:relative;z-index:1}
 .kn-kpi b{display:block;font-size:20px;font-weight:800;line-height:1.1;color:var(--ink)}
 .kn-kpi span{font-size:11px;color:var(--ink3)}
 .kn-upload{gap:0}
@@ -2344,7 +2363,7 @@ table.m-table{table-layout:fixed}
 .kn-paste-btn{width:100%;border:1px dashed var(--line);background:#fff;border-radius:9px;padding:10px;font-size:11.5px;color:var(--ink2);cursor:pointer;font-family:inherit;transition:.15s}
 .kn-paste-btn:hover{border-color:var(--blue);color:var(--blue);background:#f8faff}
 .kn-src-tag{display:inline-block;font-size:9.5px;font-weight:800;padding:2px 7px;border-radius:8px;white-space:nowrap}
-.src-ocr{color:#0f766e;background:#ccfbf1}.src-seed{color:#6d28d9;background:#f1e8ff}.src-text{color:#1d4ed8;background:#dbeafe}
+.src-ocr{color:#0f766e;background:#ccfbf1}.src-seed{color:#6d28d9;background:#f1e8ff}.src-text{color:#1d4ed8;background:#dbeafe}.src-paste{color:#b45309;background:#fef3c7}
 /* OCR 进度弹窗 */
 .ocr-panel{padding:24px}
 .ocr-file{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
@@ -2491,3 +2510,59 @@ body.no-scroll{overflow:hidden}
 .rd-table td.rd-ans b{color:#059669;font-weight:900;margin-right:2px}
 .rd-table td:nth-child(3) b{color:#e11d48}
 .rd-table em.rd-src{display:block;font-style:normal;font-size:10px;color:var(--ink3);margin-top:3px}
+
+/* ===== 随机模拟卷：考试全流程可视化（4节点+连线）===== */
+.erp-flow{display:flex;align-items:center;gap:26px;background:linear-gradient(100deg,#ffffff,#f7f9ff);border:1px solid #dfe6f5;border-radius:16px;padding:10px 22px;box-shadow:0 6px 20px rgba(99,102,241,.1)}
+.epf-hd{display:flex;flex-direction:row;align-items:center;gap:10px;flex:none;padding-right:20px;border-right:1px solid rgba(99,102,241,.14)}
+.epf-hd-ic{width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#7c9dff,#4f46e5);color:#fff;box-shadow:0 5px 12px rgba(99,102,241,.28)}
+.epf-hd-ic svg{width:20px;height:20px}
+.epf-hd>div{display:flex;flex-direction:column;gap:3px}
+.epf-hd b{font-size:14px;color:#312e81;font-weight:900;white-space:nowrap}
+.epf-hd>div span{font-size:10px;color:#6b7397;white-space:nowrap}
+.epf-steps{display:flex;align-items:stretch;gap:0;flex:1}
+.epf-step{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:linear-gradient(160deg,#fff 32%,var(--tint) 165%);border:1px solid rgba(255,255,255,.95);border-radius:14px;padding:9px 8px;overflow:hidden;box-shadow:0 5px 16px rgba(99,102,241,.09),inset 0 1px 0 rgba(255,255,255,.9)}
+.epf-glow{position:absolute;right:-24px;bottom:-38px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,var(--tint),transparent 70%);opacity:.9;pointer-events:none}
+.epf-bar{position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.55}
+.epf-node{position:relative;width:40px;height:40px;flex:none;border-radius:13px;display:grid;place-items:center;color:#fff;box-shadow:0 6px 14px rgba(99,102,241,.22)}
+.epf-node.b{background:linear-gradient(135deg,#7c9dff,#4f46e5)}
+.epf-node.p{background:linear-gradient(135deg,#a78bfa,#7c3aed)}
+.epf-node.r{background:linear-gradient(135deg,#fb7185,#e11d48)}
+.epf-node.c{background:linear-gradient(135deg,#22d3ee,#0891b2)}
+.epf-node svg{width:19px;height:19px}
+.epf-no{position:absolute;top:-6px;right:-6px;min-width:17px;height:17px;padding:0 4px;border-radius:10px;background:#fff;color:#4f46e5;font-size:10px;font-weight:900;display:grid;place-items:center;box-shadow:0 2px 6px rgba(99,102,241,.22)}
+.epf-txt{display:flex;flex-direction:column;gap:4px;text-align:center}
+.epf-txt b{position:relative;font-size:13px;color:var(--accent);font-weight:800;white-space:nowrap}
+.epf-txt span{position:relative;font-size:10px;color:var(--ink3);white-space:nowrap}
+.epf-link{flex:0 0 26px;align-self:center;height:2px;border-radius:2px;background:linear-gradient(90deg,#c7d2fe,#ddd6fe);position:relative;margin:0 4px}
+.epf-link::after{content:'';position:absolute;right:-1px;top:-3px;border-left:6px solid #c7d2fe;border-top:4px solid transparent;border-bottom:4px solid transparent}
+@media(max-width:1180px){.erp-flow{flex-direction:column;align-items:flex-start;gap:14px}.epf-hd{padding-right:0;border-right:none}.epf-steps{width:100%;flex-wrap:wrap;gap:10px}.epf-step{flex:1 1 42%}.epf-link{display:none}}
+/* 随机模拟卷：内容撑满视口，流程图随高度伸展 */
+.main-col:has(.erp-wrap){display:flex;flex-direction:column}
+.main-col:has(.erp-wrap) .erp-wrap{flex:1;min-height:0}
+.main-col:has(.erp-wrap) .erp-flow{flex:1;min-height:80px;justify-content:center}
+
+/* 无原文出处标注：管理员录入题目（不造假页码） */
+.no-src-hint{color:#8b91ad;font-size:11px;line-height:1.6}
+.fav-src.no-src{color:#8b91ad}
+.fav-src.no-src .fav-ic{color:#a5b4fc}
+.rd-src.no-src{color:#94a3b8;font-style:normal}
+.ask-page.no-src{background:rgba(148,163,184,.12);color:#7c839c}
+.no-src-cell{color:#b8becd}
+/* 表单必填标识：红色星号（参考「姓名 *」样式） */
+.field label .req{color:#e11d48;font-style:normal;font-weight:900;margin-left:2px;font-size:13px}
+
+/* 知识管理：粘贴文本卡片（三种上传方式的第三种，暖色系区分） */
+.kn-channel-paste{border-color:#fde68a;background:linear-gradient(135deg,#fffbeb,#fff)}
+.kc-ic.kc-paste{background:linear-gradient(135deg,#fbbf24,#d97706);color:#fff}
+.kn-drop-paste{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;min-height:84px;padding:14px 10px;border:1.5px dashed #fcd34d;border-radius:10px;background:#fffbeb;color:var(--ink2);cursor:pointer;font-family:inherit;transition:.15s}
+.kn-drop-paste:hover{border-color:#d97706;background:#fef3c7;color:#92400e}
+.kn-drop-paste .kn-drop-ic{color:#d97706;font-size:22px;line-height:1;margin-bottom:2px}
+.kn-drop-paste b{font-size:11.5px;font-weight:700}
+.kn-drop-paste>span:last-child{font-size:10px;color:var(--ink3)}
+
+/* 知识管理：上传方式标题旁的 ⓘ 悬浮提示（替代原「怎么选」卡片） */
+.kc-tip{position:relative;width:15px;height:15px;flex:none;margin-left:auto;border:1.5px solid #b8c0d8;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:800;color:#8b93ab;cursor:help;line-height:1;background:#fff}
+.kc-tip:hover{border-color:#4f46e5;color:#4f46e5}
+.kc-tip-pop{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%) translateY(4px);width:210px;background:#1e2438;color:#fff;font-size:10.5px;font-weight:400;line-height:1.55;text-align:left;padding:9px 11px;border-radius:8px;box-shadow:0 6px 18px rgba(15,23,42,.22);opacity:0;visibility:hidden;transition:.16s;pointer-events:none;z-index:50}
+.kc-tip-pop::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:#1e2438}
+.kc-tip:hover .kc-tip-pop{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}

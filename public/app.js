@@ -10,7 +10,7 @@ function chapCountCn(){
   if(n<20)return '十'+(n%10?d[n%10]:'');
   return String(n);
 }
-let state={daily:false,page:'home',chapter:'',chapterType:'',mode:'practice',paper:null,answers:{},correctIds:new Set(),result:null,typeFilter:'',chapterFilter:'',authorFilter:'',kw:'',causeFilter:'all',misPage:1,misSize:20,favPage:1,favSize:20,recPage:1,recSize:20,bankPage:1,bankSize:20,examPage:1,examSize:20,memPage:1,memSize:20};
+let state={daily:false,page:'home',chapter:'',chapterType:'',mode:'practice',paper:null,answers:{},correctIds:new Set(),result:null,typeFilter:'',chapterFilter:'',authorFilter:'',kw:'',causeFilter:'all',misPage:1,misSize:20,favPage:1,favSize:20,recPage:1,recSize:20,bankPage:1,bankSize:20,examPage:1,examSize:20,memPage:1,memSize:20,knPage:1,knSize:10};
 
 async function api(path,opts={}){
   const r=await fetch(path,{headers:{'Content-Type':'application/json'},...opts,body:opts.body?JSON.stringify(opts.body):undefined});
@@ -401,6 +401,7 @@ function inActiveExam(){
 }
 /* 章节练习/每日一练答题中（非考试）：切走也要提示 */
 function inActivePractice(){
+  if(state.mode==='practice'&&state.daily&&!state.quizStarted)return false; /* 每日一练未点开始，只是看题 */
   return state.mode==='practice'&&!!(state.paper&&state.paper.length)&&!state.submitted;
 }
 function guardExamLeave(next){
@@ -702,9 +703,9 @@ async function renderHome(){
   const modes=[
     {page:'practice',name:'每日一练',desc:'随机抽题，快速热身，答完即时看解析与技巧',ic:'book'},
     {page:'chapters',name:'章节练习',desc:`按${chapCountCn()}大章节+题型逐个突破，定点补薄弱`,ic:'cube'},
-    {page:'exam',name:'模拟考试',desc:'50题标准卷限时作答，交卷出得分与排名',ic:'clock'},
+    {page:'exam',name:'官方考试',desc:'管理员发布 · 指定范围与时长，交卷出得分与排名',ic:'clock',tab:'official'},
     {page:'cards',name:'卡片复习',desc:'像背单词一样翻卡记忆，零压力打基础',ic:'cards'},
-    {page:'mistakes',name:'错题本',desc:'错题自动收录，错题归因，针对性再巩固',ic:'target'},
+    {page:'exam',name:'随机模拟考',desc:'系统自动组卷 · 随时开考，交卷即出得分',ic:'target',tab:'random'},
     {page:'challenge',name:'答题闯关',desc:`${chapCountCn()}关递进闯关，连击与星级，边玩边学`,ic:'flag'}
   ];
   // 薄弱章节汇总（首页面板用）
@@ -741,7 +742,7 @@ async function renderHome(){
     </div>
     <div class="sec-t">练习模式 <span class="sec-en">LEARNING MODES</span></div>
     <div class="mode-grid mode-card-grid">
-      ${modes.map((m,i)=>`<div class="mode-card" onclick="goPage('${m.page}')">
+      ${modes.map((m,i)=>`<div class="mode-card" onclick="${m.tab?`goExamMode('${m.tab}')`:`goPage('${m.page}')`}">
         <span class="mc-glow"></span>
         <div class="mc-art">${ICON3D[m.ic]}</div>
         <div class="mc-info"><span class="mc-no">MODE 0${i+1}</span><b>${m.name}</b><p>${m.desc}</p><span class="mc-enter">进入练习 →</span></div>
@@ -819,6 +820,10 @@ function goPage(pg){
     render();
   });
 }
+function goExamMode(tab){
+  state.examTab=tab;
+  goPage('exam');
+}
 function goLogin(){location.href='/login.html';}
 
 /* ===== 答题通用 ===== */
@@ -851,11 +856,12 @@ function renderQuiz(){
       ? `<div class="quiz-bar locked-bar"><div class="st"><b class="lb-ok">✓ ${state.daily?'今日练习已完成':(state.examTimedOut?'考试时间到 · 已自动交卷':'本卷已交卷')}</b><span> · 得分 ${lrScore} / ${lrFull} 分 · ${state.daily?'明天会重新出 10 道新题':'交卷后不可再修改作答'}</span></div>
       <div>${state.daily?'<button class="btn" onclick="renderPractice()">返回今日结果</button>':'<button class="btn btn-primary" onclick="restartQuiz()">再做一卷</button>'}</div></div>`
       : `<div class="quiz-bar"><div class="st">当前进度 <b id="qDone2">0</b><span> / ${state.paper.length} 题</span></div>
-      <div>${mode==='exam'?`<span class="exam-timer" style="font-size:12px;color:var(--ink3);margin-right:12px">⏱ 剩余 <b id="timer" style="color:var(--ink2)">--:--</b> · 限时 ${Math.round((state.examLimitSec||3600)/60)} 分钟</span><button class="btn btn-primary" onclick="submitExam()">交卷判分</button>`:(state.daily?`<span style="font-size:12px;color:var(--ink3);margin-right:12px">⏱ <span id="timer">--:--</span></span><button class="btn btn-primary" onclick="submitPractice()">提交并看解析</button>`:'<button class="btn btn-primary" onclick="submitPractice()">提交并看解析</button>')}</div></div>`}
+      <div id="quizActions">${mode==='exam'?`<span class="exam-timer" style="font-size:12px;color:var(--ink3);margin-right:12px">⏱ 剩余 <b id="timer" style="color:var(--ink2)">--:--</b> · 限时 ${Math.round((state.examLimitSec||3600)/60)} 分钟</span><button class="btn btn-primary" onclick="submitExam()">交卷判分</button>`:(state.daily?(state.quizStarted?`<span style="font-size:12px;color:var(--ink3);margin-right:12px">⏱ <span id="timer">--:--</span></span><button class="btn btn-primary" onclick="submitPractice()">提交并看解析</button>`:`<span style="font-size:12px;color:var(--ink3);margin-right:12px">先从容看题，点击开始后计时</span><button class="btn btn-primary" onclick="startDailyQuiz()">▶ 开始答题</button>`):'<button class="btn btn-primary" onclick="submitPractice()">提交并看解析</button>')}</div></div>`}
     <div id="qlist">${state.paper.map((q,i)=>questionHTML(q,i,mode)).join('')}</div>
     <div id="resultBox"></div>`;
   loadQuizCoverage();
   if(locked){updateDone();if(state.lastResult)showResult(state.lastResult,true);}
+  else if(state.daily&&!state.quizStarted){sec=0;updateTimer();}
   else startTimer();
 }
 // 异步拉收藏状态
@@ -926,7 +932,7 @@ function questionHTML(q,i,mode){
   const fbHTML=g?`<div class="fb ${g.right?'ok':'no'}"><b>${g.right?'✓ 正确':'✗ 错误'} · 你的答案 ${esc(String(g.userAnswer||'未作答'))} · 正确答案 ${esc(Array.isArray(g.correct)?g.correct.join(' / '):String(g.correct||''))}</b>
     <div style="margin-top:5px">📖 <b>考点解析：</b>${stripPagePrefix(g.explanation)||'—'}</div>
     ${g.tip?`<div style="margin-top:6px">💡 ${g.tip}</div>`:''}
-    ${g.sourcePage?`<div class="meta">📄 原文出处：${esc(g.sourceDoc||'课件')} · 第 ${g.sourcePage} 页</div>`:''}
+    ${sourceLineHTML(g)}
   </div>`:'';
   return `<div class="quiz-card${locked?' locked':''}" id="qcard_${q.id}">
     <div class="q-head"><span class="q-num">第 ${qn} 题 · ${q.chapter||'综合'}</span><span class="q-hd-r"><span class="q-type qt-${q.type||'single'}">${q.typeName||TYPE_NAME[q.type]}</span><button class="q-fav-btn${state.favIds&&state.favIds.has(q.id)?' on':''}" onclick="toggleQuestionFav('${q.id}',this)" title="${state.favIds&&state.favIds.has(q.id)?'取消收藏':'收藏本题'}">${state.favIds&&state.favIds.has(q.id)?'★':'☆'}</button></span></div>
@@ -978,8 +984,8 @@ async function checkOne(qid){
   $('#fb_'+qid).innerHTML=`<div class="fb ${d.right?'ok':'no'}"><b>${d.right?'✓ 正确':'✗ 错误'} · 你的答案 ${d.userAnswer} · 正确答案 ${d.correct}</b>
     <div style="margin-top:5px">📖 <b>考点解析：</b>${stripPagePrefix(d.explanation)||'—'}</div>
     <div style="margin-top:6px">💡 ${d.tip}</div>
-    ${d.sourcePage?`<div class="meta">📄 原文出处：${esc(d.sourceDoc||'课件')} · 第 ${d.sourcePage} 页</div>`:''}
-    ${quote?`<div class="quote-block" id="qb_${qid}"><div class="qh">📘 课件原文（第 ${d.sourcePage} 页）：</div><span id="qbt_${qid}">${quote.slice(0,240)}${quote.length>240?'…':''}</span></div>
+    ${sourceLineHTML(d)}
+    ${(quote&&d.sourcePage)?`<div class="quote-block" id="qb_${qid}"><div class="qh">📘 课件原文（第 ${d.sourcePage} 页）：</div><span id="qbt_${qid}">${quote.slice(0,240)}${quote.length>240?'…':''}</span></div>
       ${quote.length>240?`<span class="quote-toggle" id="qt_${qid}" onclick="toggleQuote('${qid}')">展开完整课件原文 ▾</span>`:''}`:''}
     </div>`;
   const card=$('#qcard_'+qid);
@@ -1105,7 +1111,7 @@ function showResult(r,skipScroll){
   <div class="panel">
     <div style="font-weight:800;font-size:14px;margin-bottom:12px">逐题明细</div>
     <table><thead><tr><th style="width:38%">题目</th><th style="width:70px;white-space:nowrap">结果</th><th style="width:70px;white-space:nowrap">你的答案</th><th style="width:70px;white-space:nowrap">正确答案</th><th>解析</th></tr></thead><tbody>
-    ${r.answers.map(a=>`<tr><td>${a.question}</td><td style="white-space:nowrap"><span class="tag ${a.right?'g':'r'}">${a.right?'正确':'错误'}</span></td><td>${a.userAnswer}</td><td>${a.correct}</td><td style="font-size:11px"><div>📖 <b>考点解析：</b>${stripPagePrefix(a.explanation)||'—'}</div>${a.sourcePage?`<div style="color:var(--ink3);font-size:10px;margin-top:4px">📄 原文出处：${esc(a.sourceDoc||'课件')} · 第 ${a.sourcePage} 页</div>`:''}</td></tr>`).join('')}
+    ${r.answers.map(a=>`<tr><td>${a.question}</td><td style="white-space:nowrap"><span class="tag ${a.right?'g':'r'}">${a.right?'正确':'错误'}</span></td><td>${a.userAnswer}</td><td>${a.correct}</td><td style="font-size:11px"><div>📖 <b>考点解析：</b>${stripPagePrefix(a.explanation)||'—'}</div>${sourceLineHTML(a,{cls:'',noSrcCls:''})}</td></tr>`).join('')}
     </tbody></table>
     <div style="margin-top:16px;display:flex;gap:10px;justify-content:center"><button class="btn" onclick="goPage('mistakes')">查看错题本</button>${state.daily?'<button class="btn btn-primary" onclick="renderPractice()">返回每日一练</button>':'<button class="btn btn-primary" onclick="restartQuiz()">再练一组</button>'}</div>
   </div>`;
@@ -1131,6 +1137,14 @@ function showResult(r,skipScroll){
 function restartQuiz(){state.paper=null;state.answers={};state.submitted=false;state.lastResult=null;state.gradeMap=null;state.daily=false;render();}
 let sec=0;
 function fmtSec(n){n=Math.max(0,Math.floor(n));return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');}
+/* 每日一练：点「开始答题」后才开始计时 */
+function startDailyQuiz(){
+  if(state.quizStarted)return;
+  state.quizStarted=true;
+  startTimer();
+  const act=$('#quizActions');
+  if(act)act.innerHTML=`<span style="font-size:12px;color:var(--ink3);margin-right:12px">⏱ <span id="timer">00:00</span></span><button class="btn btn-primary" onclick="submitPractice()">提交并看解析</button>`;
+}
 function startTimer(){
   sec=0;clearInterval(window._timer);updateTimer();
   window._timer=setInterval(()=>{
@@ -1160,6 +1174,7 @@ async function renderPractice(){
   const d=await api('/api/daily?userId='+encodeURIComponent(USER.id));
   if(d.done){renderDailyDone(d.record);return;}
   state.paper=d.paper;state.answers={};state.submitted=false;state.lastResult=null;state.gradeMap=null;
+  state.quizStarted=false;
   state.mode='practice';state.daily=true;state.chapter='';state.chapterType='';renderQuiz();
 }
 // 今日已练完：只展示成绩，明天再出新题
@@ -1217,7 +1232,7 @@ async function renderChapters(){
         stats[ch].n++;if(a.right)stats[ch].right++;
       }));
     }catch(e){}
-    $('#main').innerHTML=`<div class="panel-hd"><h2>章节练习</h2><span class="sub">按章节定点突破 · 一次只练一种题型</span></div>
+    $('#main').innerHTML=`<div class="panel-hd"><div class="hd-l"><h2>章节练习</h2><span class="hd-pill"><b>${(META.chapters||[]).length}</b> 个章节</span></div><span class="sub">按章节定点突破 · 一次只练一种题型</span></div>
       ${masteryLegendHTML()}
       <div class="chap-grid">${META.chapters.map((c,i)=>{
         const s=stats[c]||{n:0,right:0},rate=s.n?Math.round(s.right/s.n*100):0;
@@ -1450,14 +1465,24 @@ async function renderExam(){
             <div class="erp-detail-note">每次开考题目都不同 · 已练过的题会尽量避开 · 交卷后统一判分</div>
           </div>
         </div>
-        <div class="erx-rules">
-          ${[{ic:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',t:'限时 60 分钟',d:'60:00 倒计时，最后 5 分钟高亮提醒'},
-             {ic:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="4"/>',t:'超时自动交卷',d:'时间用尽弹提示，自动判分并记录成绩'},
-             {ic:'<path d="M5 12l4.5 4.5L19 7"/>',t:'交卷即锁定',d:'判分后不能再改答案，也不能重复提交'},
-             {ic:'<path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.3 6.8 19.2l1-5.9-4.3-4.1 5.9-.8z"/>',t:'错题自动收录',d:'答错题目进入错题本，标注错因便于复盘'}].map(r=>`
-            <div class="erx-rule"><span class="erx-r-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${r.ic}</svg></span><div><b>${r.t}</b><span>${r.d}</span></div></div>`).join('')}
-        </div>
         <div class="erp-cta"><div><b>准备好了吗？</b><span>点击后将 AI 现场组卷，进入 50 题限时考试</span></div><button class="btn btn-primary" onclick="quickExam()">生成试卷并开始 →</button></div>
+        <div class="erp-flow">
+          <div class="epf-hd"><span class="epf-hd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><div><b>考试全流程</b><span>一次模拟考，走通练考闭环</span></div></div>
+          <div class="epf-steps">
+            ${[
+              {n:'01',t:'AI 现场组卷',d:'1000+ 题库即时抽取',ic:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h5"/>',c:'b',a:'#4f46e5',ti:'#dfe7ff'},
+              {n:'02',t:'限时 60 分钟',d:'50题作答 · 末5分钟提醒',ic:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>',c:'p',a:'#7c3aed',ti:'#eae2ff'},
+              {n:'03',t:'交卷即判分',d:'出得分排名 · 交后锁定',ic:'<circle cx="12" cy="12" r="9"/><path d="M8 12l2.6 2.6L16.4 9"/>',c:'r',a:'#e11d48',ti:'#ffe0ee'},
+              {n:'04',t:'错题自动归档',d:'错因标注 · 一键补练',ic:'<path d="M4 19h16M6 16l4-5 3 3 5-7"/><path d="M15 7h3v3"/>',c:'c',a:'#0891b2',ti:'#d7f3fa'}
+            ].map((x,i)=>`
+              ${i>0?'<span class="epf-link"></span>':''}
+              <div class="epf-step" style="--accent:${x.a};--tint:${x.ti}">
+                <span class="epf-glow"></span><span class="epf-bar"></span>
+                <span class="epf-node ${x.c}"><span class="epf-no">${x.n}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${x.ic}</svg></span>
+                <div class="epf-txt"><b>${x.t}</b><span>${x.d}</span></div>
+              </div>`).join('')}
+          </div>
+        </div>
       </div>`}`;
 }
 function startExam(id){ensureExamAudio();state.examId=id;render();}
@@ -1639,6 +1664,19 @@ function favLetters(v,options){
   return set;
 }
 /* 收藏卡解析：去掉开头的"第X页…："页码前缀（出处行已有页码，避免重复） */
+/* 统一出处标注：有依据显示原文出处，无依据标注来源不造假 */
+function sourceLineHTML(obj,opt){
+  opt=opt||{};
+  const page=obj&&obj.sourcePage, doc=(obj&&obj.sourceDoc)||'课件';
+  if(page){
+    const cls=opt.meta?'meta':(opt.cls||'meta');
+    const tag=opt.tag||'📄';
+    return `<div class="${cls}">${tag} 原文出处：${esc(doc)} · 第 ${esc(page)} 页</div>`;
+  }
+  const cls=opt.noSrcCls||'no-src-hint';
+  const who=(obj&&obj.author)||'管理员';
+  return `<div class="${cls}">✎ ${esc(who)}录入 · 无原文出处</div>`;
+}
 function stripPagePrefix(t){
   return String(t||'').replace(/^第\s*\d+\s*页[^：:]{0,12}[：:]\s*/,'').trim();
 }
@@ -1664,7 +1702,7 @@ function favCardHTML(x){
     ${opts}
     <div class="fav-ans"><span class="fa-lbl">正确答案</span><b>${ans}</b>${mineHTML}</div>
     ${stripPagePrefix(x.explanation)?`<div class="fav-exp"><span class="fav-ic">${EXP_LINE_ICONS.book}</span><b>考点解析：</b>${stripPagePrefix(x.explanation)}</div>`:''}
-    ${x.sourcePage?`<div class="fav-src"><span class="fav-ic">${EXP_LINE_ICONS.file}</span>原文出处：${esc(x.sourceDoc||'课件')} · 第 ${x.sourcePage} 页</div>`:''}
+    ${x.sourcePage?`<div class="fav-src"><span class="fav-ic">${EXP_LINE_ICONS.file}</span>原文出处：${esc(x.sourceDoc||'课件')} · 第 ${x.sourcePage} 页</div>`:`<div class="fav-src no-src"><span class="fav-ic">✎</span>${esc((x.author||'管理员'))}录入 · 无原文出处</div>`}
   </div>`;
 }
 function applyFavFilter(){
@@ -1937,7 +1975,7 @@ async function viewRecord(id){
     const ans=answerWithOptions(a.correct,type,q.options);
     const mine=answerWithOptions(a.userAnswer,type,q.options);
     return `<tr>
-      <td>${esc(a.question)}${a.sourcePage?`<em class="rd-src">第${a.sourcePage}页</em>`:''}</td>
+      <td>${esc(a.question)}${a.sourcePage?`<em class="rd-src">第${a.sourcePage}页</em>`:'<em class="rd-src no-src">无出处</em>'}</td>
       <td><span class="tag ${a.right?'g':'r'}">${a.right?'对':'错'}</span></td>
       <td>${mine}</td>
       <td class="rd-ans">${ans}</td>
@@ -1979,7 +2017,7 @@ async function renderAdminQuestions(){
         <span class="q-filter-actions"><button class="btn" onclick="resetQuestionFilter()">重置</button><button class="btn btn-primary" onclick="applyQuestionFilter()">查询</button></span>
       </div>
       <table class="q-table"><colgroup><col style="width:9%"><col style="width:7%"><col style="width:36%"><col style="width:12%"><col style="width:12%"><col style="width:7%"><col style="width:5%"><col style="width:12%"></colgroup><thead><tr><th>ID</th><th>题型</th><th>题干</th><th>出题人</th><th>章节</th><th>出处</th><th>答案</th><th>操作</th></tr></thead><tbody>
-      ${d.items.map(q=>`<tr><td style="font-size:10px;color:var(--ink3)">${q.id}</td><td><span class="tag tag-type t-${q.type}">${q.typeName}</span></td><td class="q-question" title="${esc(q.question)}">${q.question}</td><td>${authorBadge(q.author||'系统导入')}</td><td>${q.chapter}</td><td>P${q.sourcePage}</td><td>${q.answer}</td><td><span class="q-ops"><button class="btn btn-xs" onclick="openEditQuestion('${q.id}')">编辑</button><button class="btn btn-xs btn-del" onclick="confirmDelQuestion('${q.id}','${esc(q.question).replace(/'/g,"\\'")}')">删除</button></span></td></tr>`).join('')}
+      ${d.items.map(q=>`<tr><td style="font-size:10px;color:var(--ink3)">${q.id}</td><td><span class="tag tag-type t-${q.type}">${q.typeName}</span></td><td class="q-question" title="${esc(q.question)}">${q.question}</td><td>${authorBadge(q.author||'系统导入')}</td><td>${q.chapter}</td><td>${q.sourcePage?'P'+q.sourcePage:'<span class="no-src-cell">—</span>'}</td><td>${q.answer}</td><td><span class="q-ops"><button class="btn btn-xs" onclick="openEditQuestion('${q.id}')">编辑</button><button class="btn btn-xs btn-del" onclick="confirmDelQuestion('${q.id}','${esc(q.question).replace(/'/g,"\\'")}')">删除</button></span></td></tr>`).join('')}
       </tbody></table>
       ${paginationHTML(d.total,state.bankPage,state.bankSize,'bankGoPage','bankSetSize')}
     </div>`;
@@ -2209,21 +2247,30 @@ function delOptionRow(btn){
 function editQuestion(q){
   $('#modalBox').innerHTML=`<div class="modal-hd"><b>${q?'编辑题目':'新增题目'}</b><span class="x" onclick="closeModal()">×</span></div>
     <div class="modal-bd"><div class="grid2">
-      <div class="field"><label>题型</label><select id="fqType">${['single','multiple','judge','fill'].map(t=>`<option value="${t}" ${q&&q.type===t?'selected':''}>${TYPE_NAME[t]}</option>`).join('')}</select></div>
-      <div class="field"><label>章节</label><select id="fqChap" onchange="toggleNewChapter('fqChap','fqChapNew',this.value)">${META.chapters.map(c=>`<option ${q&&q.chapter===c?'selected':''}>${c}</option>`).join('')}<option value="__new__">＋ 新建章节…</option></select><input id="fqChapNew" placeholder="输入新章节名称" style="display:none;margin-top:6px;width:100%;border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;font-family:inherit"></div>
+      <div class="field"><label>题型<i class="req">*</i></label><select id="fqType" onchange="updateOptReq()">${['single','multiple','judge','fill'].map(t=>`<option value="${t}" ${q&&q.type===t?'selected':''}>${TYPE_NAME[t]}</option>`).join('')}</select></div>
+      <div class="field"><label>章节<i class="req">*</i></label><select id="fqChap" onchange="toggleNewChapter('fqChap','fqChapNew',this.value)">${META.chapters.map(c=>`<option ${q&&q.chapter===c?'selected':''}>${c}</option>`).join('')}<option value="__new__">＋ 新建章节…</option></select><input id="fqChapNew" placeholder="输入新章节名称" style="display:none;margin-top:6px;width:100%;border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;font-family:inherit"></div>
     </div>
-    <div class="field"><label>题干</label><textarea id="fqQ" rows="3">${q?q.question:''}</textarea></div>
-    <div class="field"><label>选项（按 A / B / C… 顺序填写；填空/判断题可留空）</label>
+    <div class="field"><label>题干<i class="req">*</i></label><textarea id="fqQ" rows="3">${q?q.question:''}</textarea></div>
+    <div class="field"><label>选项<i class="req opt-req">*</i>（按 A / B / C… 顺序填写；<span id="optHint">单选/多选题必填</span>，填空/判断题可留空）</label>
       <div id="qoList" class="qo-list">${optionRowsInit(q?q.options:[])}</div>
       <button type="button" class="qo-add" onclick="addOptionRow()">＋ 添加选项</button>
     </div>
     <div class="grid2">
-      <div class="field"><label>答案（如 A / AB / 正确 / 答案文本）</label><input id="fqAns" value="${q?q.answer:''}"></div>
-      <div class="field"><label>出处页码</label><input id="fqPage" type="number" value="${q?q.sourcePage:1}"></div>
+      <div class="field"><label>答案（如 A / AB / 正确 / 答案文本）<i class="req">*</i></label><input id="fqAns" value="${q?q.answer:''}"></div>
+      <div class="field"><label>出处页码 <span style="font-size:10px;color:var(--ink3);font-weight:400">（选填，无文件依据可留空）</span></label><input id="fqPage" type="number" min="1" placeholder="留空表示无原文出处" value="${q&&q.sourcePage?q.sourcePage:''}"></div>
     </div>
-    <div class="field"><label>解析</label><textarea id="fqExp" rows="2">${q?q.explanation:''}</textarea></div>
+    <div class="field"><label>解析<span style="font-size:10px;color:var(--ink3);font-weight:400">（选填）</span></label><textarea id="fqExp" rows="3" placeholder="讲清为什么答案是它：正确答案的依据是什么？其他选项为什么不对？帮助同事真正理解，而不是只抄一句原文。">${q?q.explanation:''}</textarea><div style="font-size:10px;color:var(--ink3);margin-top:4px">好的解析 = 讲清理由 + 排除干扰项，让同事知其然也知其所以然</div></div>
     </div><div class="modal-ft"><button class="btn" onclick="closeModal()">取消</button><button class="btn btn-primary" onclick="saveQuestion('${q?q.id:''}')">保存</button></div>`;
-  $('#modal').classList.remove('hidden');enhanceSelects($('#modalBox'));
+  $('#modal').classList.remove('hidden');enhanceSelects($('#modalBox'));updateOptReq();
+}
+/* 选项必填标识随题型切换：单选/多选必填，判断/填空可留空 */
+function updateOptReq(){
+  const t=$('#fqType')?$('#fqType').value:'single';
+  const need=(t==='single'||t==='multiple');
+  const star=document.querySelector('#modalBox .opt-req');
+  const hint=document.getElementById('optHint');
+  if(star)star.style.display=need?'':'none';
+  if(hint)hint.textContent=need?'单选/多选题必填':'判断题可留空';
 }
 async function saveQuestion(id){
   let chapter=$('#fqChap').value;
@@ -2232,7 +2279,7 @@ async function saveQuestion(id){
   const options=[...document.querySelectorAll('#qoList .qo-in')].map(inp=>inp.value.trim()).filter(Boolean);
   const body={type:$('#fqType').value,typeName:TYPE_NAME[$('#fqType').value],chapter,
     question:$('#fqQ').value.trim(),options,
-    answer:$('#fqAns').value.trim(),sourcePage:Number($('#fqPage').value)||1,explanation:$('#fqExp').value.trim()};
+    answer:$('#fqAns').value.trim(),sourcePage:$('#fqPage').value.trim()?Number($('#fqPage').value):null,explanation:$('#fqExp').value.trim()};
   // 新增题目记录出题人=当前登录账号真实姓名（AI 出题走 saveAIGen 单独标 AI）
   if(!id&&USER)body.author=USER.name;
   if(!body.question||!body.answer){toast('题干和答案必填');return;}
@@ -2242,7 +2289,7 @@ async function saveQuestion(id){
 /* ===== 批量导入（CSV 模板上传，严格按模板列顺序） ===== */
 // 模板固定列顺序（与下载模板表头一致），系统按位置读取，不提供字段映射
 const IMPORT_COLS=['question','type','options','answer','explanation','chapter','page','author'];
-const IMPORT_HEADER=['题干','题型','选项','答案','解析','章节','出处页码','出题人'];
+const IMPORT_HEADER=['题干','题型','选项','答案','解析','章节','出处页码（选填）','出题人'];
 let IMPORT_STATE={rows:[],parsed:[],rawRows:[],header:true};
 function openImport(){
   IMPORT_STATE={rows:[],parsed:[],rawRows:[],header:true};
@@ -2256,7 +2303,7 @@ function openImport(){
           <label class="btn btn-primary imp-upload-btn">⇧ 上传填好的文件<input type="file" accept=".csv,.txt" onchange="handleImportFile(this)"></label>
         </div>
       </div>
-      <div style="font-size:11px;color:var(--ink3);margin-top:12px">章节列填写新章节名会自动创建该章节；出题人自动记为当前登录账号：<b style="color:var(--blue)">${esc(USER?USER.name:'系统导入')}</b></div>
+      <div style="font-size:11px;color:var(--ink3);margin-top:12px">章节列填写新章节名会自动创建该章节；<b>出处页码为选填，无文件依据可留空</b>（留空即标记为无原文出处）；出题人自动记为当前登录账号：<b style="color:var(--blue)">${esc(USER?USER.name:'系统导入')}</b></div>
       <div id="impPreview"></div>
     </div>
     <div class="modal-ft"><button class="btn" onclick="closeModal()">取消</button><button class="btn btn-primary" id="impDoBtn" onclick="doImport()" style="display:none">确认导入</button></div>`;
@@ -2264,52 +2311,68 @@ function openImport(){
 }
 /* ===== 管理端：知识管理（文档上传 + 文本切片） ===== */
 let KNOWLEDGE_DOCS=[];
+// 来源标签：与左侧三种上传通道一一对应，让每条知识看得出是怎么加进来的
+function knSrcTag(d){
+  if(d.seed)return '<span class="kn-src-tag src-seed">存量归集</span>';
+  if(d.ocr)return '<span class="kn-src-tag src-ocr">OCR 识别</span>';
+  if(d.type==='paste')return '<span class="kn-src-tag src-paste">粘贴文本</span>';
+  return '<span class="kn-src-tag src-text">文本类文件</span>';
+}
 async function renderAdminKnowledge(){
   KNOWLEDGE_DOCS=await api('/api/knowledge');
   const totalChunks=KNOWLEDGE_DOCS.reduce((a,d)=>a+d.chunkCount,0);
   const totalChars=KNOWLEDGE_DOCS.reduce((a,d)=>a+(d.size||0),0);
-  const ocrDocs=KNOWLEDGE_DOCS.filter(d=>d.ocr).length;
+  // 本月新增：最近 30 天新增的知识文档数
+  const nowMs=Date.now();
+  const newlyAdded=KNOWLEDGE_DOCS.filter(d=>d.createdAt&&(nowMs-new Date(d.createdAt).getTime())<=30*86400000).length;
+  // 知识文档列表分页
+  const knTotal=KNOWLEDGE_DOCS.length,knPages=Math.max(1,Math.ceil(knTotal/state.knSize));
+  state.knPage=Math.min(Math.max(1,state.knPage),knPages);
+  const knPageDocs=KNOWLEDGE_DOCS.slice((state.knPage-1)*state.knSize,state.knPage*state.knSize);
   $('#main').innerHTML=`<div class="panel-hd"><div class="hd-l"><h2>知识管理</h2></div></div>
     <div class="kn-kpis">
       <div class="kn-kpi"><div class="kk-ic kk-blue">▤</div><div><b>${KNOWLEDGE_DOCS.length}</b><span>知识文档</span></div></div>
       <div class="kn-kpi"><div class="kk-ic kk-violet">✂</div><div><b>${totalChunks}</b><span>知识切片</span></div></div>
       <div class="kn-kpi"><div class="kk-ic kk-cyan">≋</div><div><b>${totalChars.toLocaleString()}</b><span>总字数</span></div></div>
-      <div class="kn-kpi"><div class="kk-ic kk-amber">◉</div><div><b>${ocrDocs}</b><span>OCR 识别</span></div></div>
+      <div class="kn-kpi"><div class="kk-ic kk-amber">＋</div><div><b>${newlyAdded}</b><span>本月新增</span></div></div>
     </div>
     <div class="kn-layout">
       <div class="panel kn-upload">
         <div class="db-hd"><b>添加知识</b><span>三种方式，切片自动进入知识库</span></div>
         <div class="kn-channel">
-          <div class="kc-head"><span class="kc-ic kc-text">▤</span><div><b>文本类文件</b><em>TXT / MD / CSV / 文本型 PDF</em></div></div>
+          <div class="kc-head"><span class="kc-ic kc-text">▤</span><div><b>文本类文件</b><em>TXT / MD / CSV / 文本型 PDF</em></div><span class="kc-tip">?<span class="kc-tip-pop">文件能选中文字（不是扫描图片）就选它，自动按段落切片，秒级完成。</span></span></div>
           <label class="kn-drop" id="knDrop">
             <span class="kn-drop-ic">⇧</span><b>点击选择文件</b><span>自动按段落切片，秒级完成</span>
             <input type="file" id="knFile" accept=".txt,.md,.csv,.pdf" onchange="handleKnowledgeFile(this,false)" style="display:none">
           </label>
         </div>
         <div class="kn-channel kn-channel-ocr">
-          <div class="kc-head"><span class="kc-ic kc-ocr">◉</span><div><b>扫描版 PDF（图片型）</b><em>OCR 逐页识别，约 1–3 分钟</em></div></div>
+          <div class="kc-head"><span class="kc-ic kc-ocr">◉</span><div><b>扫描版 PDF（图片型）</b><em>OCR 逐页识别，约 1–3 分钟</em></div><span class="kc-tip">?<span class="kc-tip-pop">PDF 里选不动字、是图片截图，就用 OCR 逐页识别；进度实时显示，可最小化。</span></span></div>
           <label class="kn-drop kn-drop-ocr" id="knDropOcr">
             <span class="kn-drop-ic">◉</span><b>选择扫描 PDF 开始 OCR</b><span>识别进度会实时显示，可最小化</span>
             <input type="file" id="knFileOcr" accept=".pdf" onchange="handleKnowledgeFile(this,true)" style="display:none">
           </label>
         </div>
-        <button class="kn-paste-btn" onclick="openPasteKnowledge()">✎ 粘贴文本（手动加多段文字）</button>
-        <div class="kn-guide"><b>怎么选？</b>
-          <span>① 文件能选中文字 → <i>文本类文件</i></span>
-          <span>② PDF 选不动字、是图片 → <i>扫描版 PDF</i></span>
-          <span>③ 没有文件 / 零散文字 → <i>粘贴文本</i>（空行分段，可加很多段）</span>
+        <div class="kn-channel kn-channel-paste">
+          <div class="kc-head"><span class="kc-ic kc-paste">✎</span><div><b>粘贴文本</b><em>没有文件 / 零散文字手动录入</em></div><span class="kc-tip">?<span class="kc-tip-pop">没有文件、或只有零散文字时用；空行分段，可一次加很多段。</span></span></div>
+          <button class="kn-drop kn-drop-paste" onclick="openPasteKnowledge()">
+            <span class="kn-drop-ic">✎</span><b>粘贴多段文字</b><span>空行分段，可加很多段</span>
+          </button>
         </div>
       </div>
       <div class="panel kn-list">
         <div class="db-hd"><b>知识文档</b><span>共 ${totalChunks} 个切片 · 供 AI 出题/问答检索</span></div>
         ${KNOWLEDGE_DOCS.length?`<table><thead><tr><th>文档名称</th><th>来源</th><th>切片数</th><th>字数</th><th>上传于</th><th>操作</th></tr></thead><tbody>
-          ${KNOWLEDGE_DOCS.map(d=>`<tr><td><b>${esc(d.name)}</b></td><td>${d.ocr?'<span class="kn-src-tag src-ocr">OCR 识别</span>':d.seed?'<span class="kn-src-tag src-seed">存量归集</span>':'<span class="kn-src-tag src-text">文本切片</span>'}</td><td><b style="color:var(--blue)">${d.chunkCount}</b></td><td>${(d.size||0).toLocaleString()}</td><td style="font-size:11px;color:var(--ink3)">${d.createdAt?new Date(d.createdAt).toLocaleDateString('zh-CN'):'—'}</td><td><button class="btn btn-xs" onclick="viewKnowledgeChunks('${d.id}')">查看切片</button><button class="btn btn-xs btn-del" onclick="delKnowledge('${d.id}','${esc(d.name).replace(/'/g,"\\'")}')">删除</button></td></tr>`).join('')}
-        </tbody></table>`:'<div class="empty">暂无知识文档，用左侧方式添加知识</div>'}
+          ${knPageDocs.map(d=>`<tr><td><b>${esc(d.name)}</b></td><td>${knSrcTag(d)}</td><td><b style="color:var(--blue)">${d.chunkCount}</b></td><td>${(d.size||0).toLocaleString()}</td><td style="font-size:11px;color:var(--ink3)">${d.createdAt?new Date(d.createdAt).toLocaleDateString('zh-CN'):'—'}</td><td><button class="btn btn-xs" onclick="viewKnowledgeChunks('${d.id}')">查看切片</button><button class="btn btn-xs btn-del" onclick="delKnowledge('${d.id}','${esc(d.name).replace(/'/g,"\\'")}')">删除</button></td></tr>`).join('')}
+        </tbody></table>
+        ${knTotal?paginationHTML(knTotal,state.knPage,state.knSize,'knGoPage','knSetSize'):''}`:'<div class="empty">暂无知识文档，用左侧方式添加知识</div>'}
       </div>
     </div>`;
   // 若页面重绘时有进行中的 OCR 任务，恢复浮动胶囊
   if(OCR_CURRENT)renderOCRFloat();
 }
+function knGoPage(p){state.knPage=p;renderAdminKnowledge();}
+function knSetSize(v){state.knSize=Number(v)||10;state.knPage=1;renderAdminKnowledge();}
 function openPasteKnowledge(docId,docName){
   window._pasteDocId=docId||null;
   const appending=!!docId;
@@ -2501,11 +2564,11 @@ async function delKnowledge(id,name){
 async function doDelKnowledge(id){try{await api('/api/knowledge/'+id,{method:'DELETE'});closeModal();toast('已删除');renderAdminKnowledge();}catch(e){toast(e.message);}}
 // 下载 CSV 模板（带 UTF-8 BOM，Excel 打开中文不乱码；含2行示例）
 function downloadImportTemplate(){
-  const head=['题干','题型','选项','答案','解析','章节','出处页码','出题人'];
+  const head=IMPORT_HEADER;
   const rows=[
     head,
-    ['IPD 的英文全称是什么？','单选','Integrated Product Development;产品整合开发','IPD','依据课件第4页','术语与总览','4',''],
-    ['TR 是技术评审','判断','正确;错误','正确','TR 即技术评审','流程与阶段门禁','12','']
+    ['IPD 的英文全称是什么？','单选','Integrated Product Development;产品整合开发;IPMS 营销管理','IPD','IPD 全称 Integrated Product Development（集成产品开发）；IPMS 是营销管理体系、其余项为干扰项，故答案是 IPD。','术语与总览','',''],
+    ['TR 是技术评审','判断','正确;错误','正确','TR 即 Technical Review 技术评审，是 IPD 流程各阶段的关键决策关卡，故判「正确」。','流程与阶段门禁','','']
   ];
   const csv='\uFEFF'+rows.map(r=>r.map(c=>{
     const s=String(c==null?'':c);
@@ -2529,7 +2592,7 @@ async function downloadQuestions(){
     const items=d.items||[];
     if(!items.length){toast('当前筛选没有题目可下载');return;}
     const TYPE_CN={single:'单选',multiple:'多选',judge:'判断',fill:'填空'};
-    const head=['题干','题型','选项','答案','解析','章节','出处页码','出题人'];
+    const head=IMPORT_HEADER;
     const escCsv=c=>{const s=String(c==null?'':c);return /[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;};
     const rows=[head].concat(items.map(q=>[
       q.question||'', TYPE_CN[q.type]||q.typeName||q.type,
@@ -2599,10 +2662,11 @@ function buildImportItems(){
     const type=TYPE_ALIAS[get(1)]||'single';
     const opts=get(2);
     const options=opts?opts.split(/[;；\n]/).map(s=>s.trim()).filter(Boolean):[];
-    const page=parseInt(get(6),10)||1;
+    const pageRaw=get(6);
+    const page=pageRaw?parseInt(pageRaw,10):null;
     items.push({type,typeName:TYPE_NAME[type]||type,question,options,
       answer:get(3),explanation:get(4),chapter:get(5)||'综合',
-      sourcePage:page,author:get(7)||defaultAuthor});
+      sourcePage:Number.isFinite(page)?page:null,author:get(7)||defaultAuthor});
   }
   return{items,err:''};
 }
@@ -2749,7 +2813,7 @@ function showAIReviewModal(eng,warning){
     const ansTxt=Array.isArray(q.answer)?q.answer.join(' / '):String(q.answer||'');
     return `<div class="ar-card">
       <label class="ar-top"><input type="checkbox" class="aiPick" data-i="${i}" checked><b>${i+1}. ${esc(q.question)}</b></label>
-      <div class="ar-meta"><span class="tag tag-type t-${q.type}">${TYPE_NAME[q.type]||q.type}</span><span>归入章节：<b>${esc(q.chapter||'综合与案例')}</b></span><span>出处：${esc(q.sourceDoc||'IPD考试.pdf')} P${q.sourcePage}</span></div>
+      <div class="ar-meta"><span class="tag tag-type t-${q.type}">${TYPE_NAME[q.type]||q.type}</span><span>归入章节：<b>${esc(q.chapter||'综合与案例')}</b></span><span>出处：${q.sourcePage?esc(q.sourceDoc||'IPD考试.pdf')+' P'+q.sourcePage:'管理员录入 · 无原文出处'}</span></div>
       ${opts?`<div class="ar-opts">${opts}</div>`:''}
       <div class="ar-ans">正确答案：<b>${esc(ansTxt)}</b></div>
       <div class="ar-exp">解析：${esc(q.explanation||'—')}</div>
@@ -3612,6 +3676,11 @@ function askRefsHTML(a,msgId){
   if(!refs.length&&(a.pages||[]).length){
     refs=a.pages.map(p=>({doc:'IPD考试.pdf',page:p,question:'',chapter:''}));
   }
+  // 兼容更老的答案：连 pages 都没有，但从要点页码角标可提取（历史会话）
+  if(!refs.length&&(a.points||[]).length){
+    const oldPages=[...new Set(a.points.map(p=>Number(p&&p.page)).filter(n=>Number.isFinite(n)&&n>0))].sort((x,y)=>x-y);
+    if(oldPages.length)refs=oldPages.map(p=>({doc:'IPD考试.pdf',page:p,question:'',chapter:''}));
+  }
   if(!refs.length)return '';
   // 同一份参考文档只展示一条：按文档名合并，页码去重汇总
   const groups=new Map();
@@ -3716,7 +3785,9 @@ async function askStreamAnswer(m,ans){
       if(el)el.classList.add('appear');
       await askType(document.getElementById('ptt_'+id+'_'+i),pts[i].text,12);
       // 逐字完成后补上页码角标
-      if(pts[i].page){const ptEl=document.getElementById('ptt_'+id+'_'+i);if(ptEl)ptEl.insertAdjacentHTML('beforeend',`<span class="ask-page">第 ${pts[i].page} 页</span>`);}
+      const ptEl=document.getElementById('ptt_'+id+'_'+i);
+      if(pts[i].page){if(ptEl)ptEl.insertAdjacentHTML('beforeend',`<span class="ask-page">第 ${pts[i].page} 页</span>`);}
+      else if(ptEl)ptEl.insertAdjacentHTML('beforeend',`<span class="ask-page no-src">题库要点 · 无原文出处</span>`);
       askScrollBottom();
       await sleep(90);
     }
@@ -4127,7 +4198,7 @@ function cardStripHTML(){
   const grpCur=Math.floor(s.offset/25)+1, grpTotal=Math.max(1,Math.ceil(s.total/25));
   return `<div class="card-strip-panel">
     <div class="csp-head">
-      <div class="csp-title"><span class="csp-ic">▦</span><div><b>卡片足迹 <span class="csp-group-badge">第 ${grpCur} / ${grpTotal} 组</span></b><span>题库共 ${META.total} 题 · 当前筛选 <em style="color:var(--blue);font-style:normal;font-weight:700">${s.total}</em> 题 · 每 25 张一组 · 点击缩略卡跳转</span></div></div>
+      <div class="csp-title"><div><b>卡片足迹 <span class="csp-group-badge">第 ${grpCur} / ${grpTotal} 组</span></b><span>题库共 ${META.total} 题 · 当前筛选 <em style="color:var(--blue);font-style:normal;font-weight:700">${s.total}</em> 题 · 每 25 张一组 · 点击缩略卡跳转</span></div></div>
       <div class="csp-stats">
         <div class="csp-stat"><b>${s.cards.length}</b><span>本组卡片</span></div>
         <div class="csp-stat"><b style="color:#0891b2">${s.total}</b><span>筛选总数</span></div>
@@ -4531,7 +4602,7 @@ function drawChalQ(){
     <div class="chal-body">
       <div class="chal-q">
         <div class="q-corner">Q${String(c.idx+1).padStart(2,'0')}</div>
-        <span class="qtag">${q.typeName} · 出处 P${q.sourcePage}</span>
+        <span class="qtag">${q.typeName} · ${q.sourcePage?'出处 P'+q.sourcePage:'无原文出处'}</span>
         <div class="qtext">${q.question}</div>
         <div class="copts">${buildChalOpts(q)}</div>
         <div id="chalFb"></div>
