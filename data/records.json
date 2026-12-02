@@ -1,5 +1,290 @@
 [
   {
+    "id": "REC-MX5X5AXH-03WI",
+    "userId": "u_chenligen",
+    "mode": "practice",
+    "examId": null,
+    "source": "cards",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "Q0005",
+        "question": "IRB 是指？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "B",
+        "right": false,
+        "explanation": "第3页：IRB = Investment Review Board = 投资决策评审委员会，是 IPD 体系的重要组成部分、公司技术与产品投资决策及全生命周期管理的最高决策机构。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "术语与定义\nROBAM老板1你的AI烹饪伙伴\n墨2489王伟\n术语\n英文全称\n中文全称\n名词解释\nIntegrated Product\n关于产品开发的一种理念与方法，它强调以市场需求作为产品开发的驱动力，将产品开发作为一项投资\nIPD\n集成产品开发\nDevelopment\n来管理。\nIntegrated Product Marketing\nIPMS\n集成产品市场营销服IPMS体系是围绕单产品项目，从产品的市场机会点生成到生命周期结束的全流程市场操盘管理体系。\nandSales&amp;Service\nIRB是IPD体系的重要组成部分，是公司技术、产品与解决方案的投资决策及全生命周期管理的最高决\nIRB\nInvestmentReviewBoard\n投资决策评审委员会\n策机构。\n是IPD体系中的产品投资决策评审机构，对各产品线运作进行指导和监控，并推动各产品线、研发、市\nIntegrated Portfolio\nIPMT\n集成组合管理团队\n场、销售、服务和供应链等部门全流程的协作，负责各产品线授权范围内的产品和解决方案的投资决策\nManagement Team\n和全生命周期管理。\nRAT\nRequirementAnalysisTeam\n需求分析团队\n深度挖掘并结构化市场需求，将模糊的用户诉求转化为可执行的产品需求，确保研发与市场\n制定产品线技术及市场发展的长期路标（Roadmap），明确未来3-5年的技术演进、产品迭亻\nRDT\nRoadmapDevelopmentTeam\n产品路标开发团队\n进入策略。\nSuper Product Development\n是IPD体系中的核心跨职能团队，负责从启动到产品生命周期的全流程端到端管理，确保产品在质量、\nSPDT\n超级产品开发团队\n开发质费Team\n成本、进度上达到最优平衡。\n发质\nCharter（项目任务\n项目任务书开发流程的执行运作团队，负责制定项目任务书，对产品开发的目标、范围、策略、关键里\nCDT\nCharterDevelopmentTeam\n书）开发团队\n程碑等进行明确和规划。\n是产品开发的具体实施团队，也是一个由各职能部门代表组成的跨部门团队，在项目开始时成立、产品\nPDT\nProduct Development Team\n产品开发团队\n上市或项目取消时解散。\n产品生命周期\n围绕产品生命周期进行执行的组织，通过协调研发、生产、营销、供应链等部门，确保产品在上市后到\nLMT\nLife Cycle Management Team\n管理团队\n退市的各个阶段实现价值最大化，同时控制成本与风险。\n由各领域技术专家组成，针对技术方案、设计文档等开展专业评审，提供专业支持，识别技术缺陷与风\nTRG\nTechnical ReviewGroup\n技术评审小组\n险。\n杭州老",
+        "chapter": "术语与总览",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      }
+    ],
+    "createdAt": "2026-12-02T09:23:52.853Z"
+  },
+  {
+    "id": "REC-MX5X51VF-EIZA",
+    "userId": "u_chenligen",
+    "mode": "exam",
+    "examId": "EXAM-MX5FB19P-FCMD",
+    "source": "exam-official",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 100,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 5,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [
+      {
+        "qid": "Q0086",
+        "type": "single"
+      },
+      {
+        "qid": "GS0031",
+        "type": "single"
+      },
+      {
+        "qid": "Q0005",
+        "type": "single"
+      },
+      {
+        "qid": "Q0008",
+        "type": "single"
+      },
+      {
+        "qid": "Q0044",
+        "type": "single"
+      },
+      {
+        "qid": "GS0100",
+        "type": "single"
+      },
+      {
+        "qid": "Q0035",
+        "type": "single"
+      },
+      {
+        "qid": "GS0008",
+        "type": "single"
+      },
+      {
+        "qid": "GS0056",
+        "type": "single"
+      },
+      {
+        "qid": "GS0043",
+        "type": "single"
+      },
+      {
+        "qid": "Q0047",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0060",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0047",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0261",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0091",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0052",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0048",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0045",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0072",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0011",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0234",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0054",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0180",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0035",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0005",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0073",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0092",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0062",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0039",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0034",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0057",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0176",
+        "type": "judge"
+      },
+      {
+        "qid": "Q0254",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0034",
+        "type": "judge"
+      },
+      {
+        "qid": "Q0227",
+        "type": "judge"
+      },
+      {
+        "qid": "Q0190",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0093",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0011",
+        "type": "judge"
+      },
+      {
+        "qid": "Q0266",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0080",
+        "type": "judge"
+      },
+      {
+        "qid": "GF0179",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0024",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0073",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0032",
+        "type": "fill"
+      },
+      {
+        "qid": "Q0288",
+        "type": "fill"
+      },
+      {
+        "qid": "Q0304",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0170",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0094",
+        "type": "fill"
+      },
+      {
+        "qid": "Q0286",
+        "type": "fill"
+      },
+      {
+        "qid": "Q0301",
+        "type": "fill"
+      }
+    ],
+    "answers": [
+      {
+        "qid": "Q0086",
+        "question": "IPD 五个核心思想中的“核心思想1”是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": "A",
+        "right": false,
+        "explanation": "第10、11页：核心思想1——把产品开发作为投资来管理，从投资视角审视预期收益、成本、可行性。",
+        "sourcePage": 11,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "核心思想1：把产品开发当作投资管理\nROBAM老板1你的AI烹饪伙伴\n板电器24089王伟\n开发质量管理&amp;161022\n开发质量管理&amp;161022\n产品规划\n产品1开发\n从多个方案中选优\n产品N开发\n州老板电器2/1089王伟\n细化/设计/开发既定的选择\n开发质童理&amp;1\n开发质费管理&amp;1102\n从投资的视角审视预期收益、成本、可行性\n涉及的重要活动：\n089王伟\n市场分析\n产品规划\n产品开发\n决策\n生命周期\n杭州老板",
+        "chapter": "IPD核心思想",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      }
+    ],
+    "createdAt": "2026-12-02T09:23:41.115Z"
+  },
+  {
     "id": "REC-MX5EV3O7-NKC7",
     "userId": "u_wangwei",
     "mode": "exam",

@@ -399,7 +399,25 @@ document.addEventListener('click',e=>{
 function inActiveExam(){
   return state.mode==='exam'&&!!(state.paper&&state.paper.length)&&!state.submitted;
 }
+/* 章节练习/每日一练答题中（非考试）：切走也要提示 */
+function inActivePractice(){
+  return state.mode==='practice'&&!!(state.paper&&state.paper.length)&&!state.submitted;
+}
 function guardExamLeave(next){
+  if(inActivePractice()){
+    window._examLeaveNext=next;
+    const total=state.paper.length;
+    const done=Object.keys(state.answers||{}).filter(k=>{const v=state.answers[k];return v&&(!Array.isArray(v)||v.length);}).length;
+    const src=state.chapter?`「${esc(state.chapter)} · ${TYPE_NAME[state.chapterType]||''}练习」`:'本次练习';
+    $('#modalBox').innerHTML=`<div class="modal-hd"><b>练习进行中，确认离开？</b><span class="x" onclick="closeModal()">×</span></div>
+      <div class="modal-bd">
+        <div class="notice sub-warn"><b>${src} · 已答 ${done} / ${total} 题</b><br>直接切走会丢失本次作答与判分解析，且无法恢复。</div>
+        <div class="exl-tips"><div><b>继续做题</b><span>留在本页，继续本次练习</span></div><div><b>交卷判分并离开</b><span>立即提交已作答部分、查看解析，再前往所选模块</span></div></div>
+      </div>
+      <div class="modal-ft"><button class="btn" onclick="closeModal()">继续做题</button><button class="btn btn-primary" onclick="submitPracticeAndLeave()" ${done?'':'disabled'}>交卷判分并离开</button><button class="btn btn-del" onclick="abandonPracticeAndLeave()">放弃作答直接离开</button></div>`;
+    $('#modal').classList.remove('hidden');
+    return;
+  }
   if(!inActiveExam()){next();return;}
   window._examLeaveNext=next;
   const total=state.paper.length;
@@ -416,6 +434,20 @@ function guardExamLeave(next){
 async function submitExamAndLeave(){
   const next=window._examLeaveNext;window._examLeaveNext=null;
   try{await doSubmitExam();}catch(e){toast('交卷失败：'+e.message);return;}
+  if(next)next();
+}
+/* 练习答题中切走：先提交判分，再跳转 */
+async function submitPracticeAndLeave(){
+  const next=window._examLeaveNext;
+  closeModal();
+  try{await submitPractice();}catch(e){toast('提交失败：'+e.message);return;}
+  if(next){window._examLeaveNext=null;next();}
+}
+/* 练习答题中切走：放弃作答直接跳转 */
+function abandonPracticeAndLeave(){
+  const next=window._examLeaveNext;window._examLeaveNext=null;
+  clearInterval(window._timer);window._timer=null;
+  closeModal();
   if(next)next();
 }
 $$('.nav-item').forEach(el=>el.onclick=()=>{
@@ -1573,7 +1605,7 @@ async function renderMistakes(){
     </div>
     <div class="cause-tabs">${tabs.map(([k,label])=>`<div class="cause-tab ${state.causeFilter===k?'on':''}" onclick="state.causeFilter='${k}';state.misPage=1;render()">${label}</div>`).join('')}</div>
     <div class="panel"><table><thead><tr><th>题目</th><th>错因</th><th>章节</th><th>答错次数</th><th>正确答案</th><th>操作</th></tr></thead><tbody>
-    ${paginated.length?paginated.map(x=>`<tr><td style="max-width:420px">${x.question}</td><td><span class="cause-badge" style="background:${x.causeColor}22;color:${x.causeColor}"><span class="cd" style="background:${x.causeColor}"></span>${x.causeLabel}</span></td><td>${x.chapter}</td><td><span class="tag r">${x.wrongCount}</span></td><td>${answerWithOptions(x.answer,x.type,x.options)}</td><td><button class="btn" onclick="masterMistake('${x.id}')">已掌握</button></td></tr>`).join('')
+    ${paginated.length?paginated.map(x=>`<tr><td style="max-width:420px">${x.question}</td><td><span class="cause-badge" style="background:${x.causeColor}22;color:${x.causeColor}"><span class="cd" style="background:${x.causeColor}"></span>${x.causeLabel}</span></td><td>${x.chapter}</td><td><span class="tag r">${x.wrongCount}</span></td><td>${answerWithOptions(x.answer,x.type,x.options)}</td><td><button class="btn btn-nowrap" onclick="masterMistake('${x.id}')">已掌握</button></td></tr>`).join('')
       :`<tr><td colspan="6"><div class="empty">该错因下暂无错题</div></td></tr>`}
     </tbody></table>
     ${filtered.length>state.misSize?paginationHTML(filtered.length,state.misPage,state.misSize,'misGoPage','misSetSize'):''}

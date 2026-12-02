@@ -29,6 +29,7 @@ body{font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;font-w
 .panel-hd .sub{font-size:12px;color:var(--ink3)}
 .panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:18px}
 .btn{border:1.5px solid var(--line);background:#fff;color:var(--ink2);border-radius:9px;padding:9px 16px;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:7px;transition:.15s}
+.btn-nowrap{white-space:nowrap;padding:8px 12px;flex:none}
 .btn:hover{border-color:var(--blue);color:var(--blue)}
 .btn-primary{background:linear-gradient(100deg,#4f46e5,#7c3aed);border-color:transparent;color:#fff}
 .btn-primary:hover{color:#fff}
@@ -1864,6 +1865,25 @@ table.m-table{table-layout:fixed}
 .ws-dots-green i.on{background:#059669}
 .ws-note{font-size:10px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;height:15px;line-height:15px;margin-top:4px}
 @media(max-width:900px){.weak-sum{grid-template-columns:1fr 1fr}}
+/* 薄弱章节列表行：一层浅底卡片，序号+主体+去练习 */
+.weak-list{display:flex;flex-direction:column;gap:8px}
+.weak-row{display:flex;align-items:center;gap:12px;background:#f8faff;border:1px solid #eef1fa;border-radius:11px;padding:10px 13px;transition:.15s}
+.weak-row:hover{background:#f2f5ff;border-color:#dbe2fb;transform:translateY(-1px)}
+.wr-no{width:26px;height:26px;flex:none;border-radius:8px;display:grid;place-items:center;background:#e8edff;color:#4f46e5;font-size:12px;font-weight:900}
+.wr-body{flex:1;min-width:0}
+.wr-top{display:flex;align-items:center;gap:8px;min-width:0}
+.wr-top b{font-size:12.5px;font-weight:800;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wr-tag{flex:none;font-size:10px;font-weight:800;border-radius:10px;padding:1px 8px;line-height:1.6}
+.wr-tag.r{background:#fdecee;color:#dc2626}.wr-tag.o{background:#fff1d9;color:#d97706}
+.wr-tag.b{background:#e8edff;color:#4f46e5}.wr-tag.g{background:#dcf7ec;color:#059669}
+.wr-rate{flex:none;font-size:12px;font-weight:900;margin-left:auto}
+.wr-rate.r{color:#dc2626}.wr-rate.o{color:#d97706}.wr-rate.b{color:#4f46e5}.wr-rate.g{color:#059669}
+.wr-bar{height:5px;border-radius:3px;background:#eef1f8;overflow:hidden;margin:6px 0 5px}
+.wr-bar i{display:block;height:100%;border-radius:3px}
+.wr-bar i.r{background:#dc2626}.wr-bar i.o{background:#d97706}.wr-bar i.b{background:#4f46e5}.wr-bar i.g{background:#059669}
+.wr-f{display:flex;align-items:center;gap:14px;font-size:10.5px;color:var(--ink3);white-space:nowrap;overflow:hidden}
+.wr-go{flex:none;background:#4f46e5;border-color:#4f46e5;color:#fff;padding:7px 13px;font-size:11px;border-radius:8px}
+.wr-go:hover{background:#4338ca;border-color:#4338ca;color:#fff}
 
 /* 一组 25 张：缩略条再收紧以一行放下 */
 .csp-strip{gap:4px}
