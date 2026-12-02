@@ -12,7 +12,7 @@ const PUBLIC=path.join(__dirname,'..','public');
 // Python 路径自动探测；无 Python 时 OCR 功能优雅降级，不影响其他功能
 const {execFileSync}=require('node:child_process');
 function detectPython(){
-  const candidates=['python3','python'];
+  const candidates=['/Users/wangzainiunaiwangwangwang/.workbuddy/binaries/python/envs/default/bin/python','python3','python'];
   for(const c of candidates){
     try{
       if(c.startsWith('/')){if(fs.existsSync(c))return c;}
@@ -155,6 +155,11 @@ function runOCRTask(taskId,buf,name,createdBy){
 async function api(req,res,url){
   const p=url.pathname,m=req.method,seg=p.split('/').filter(Boolean).slice(1);
   const q=url.searchParams;
+
+  // 健康检查（供 Render 等云平台的 health check / 保活探测使用；不读数据、秒回）
+  if(p==='/api/health'&&m==='GET'){
+    return ok(res,{ok:true,service:'ipd-exam-platform',time:Date.now()});
+  }
 
   // 元信息
   if(p==='/api/meta'&&m==='GET'){
