@@ -1,0 +1,12 @@
+{
+  "name": "ipd-exam-platform",
+  "version": "1.0.0",
+  "description": "IPD3.0 全员智能练考平台 · Node 原生零依赖服务",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,157 @@
+[
+  {
+    "id": "EXAM-MX5FB19P-FCMD",
+    "title": "IPD3.0第四季度知识认证考试",
+    "dept": "全部",
+    "duration": 30,
+    "counts": {
+      "single": 10,
+      "multiple": 20,
+      "judge": 10,
+      "fill": 10
+    },
+    "status": "published",
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "fullScore": 100,
+    "startAt": "",
+    "endAt": "",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-12-02T01:04:27.181Z",
+    "publishedAt": "2026-12-02T01:04:28.688Z"
+  },
+  {
+    "id": "EXAM-MX5FAHQ6-HL86",
+    "title": "2026年P7升P8知识认证考试",
+    "dept": "全部",
+    "duration": 60,
+    "counts": {
+      "single": 10,
+      "multiple": 20,
+      "judge": 10,
+      "fill": 10
+    },
+    "status": "published",
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "fullScore": 100,
+    "startAt": "",
+    "endAt": "",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-12-02T01:04:01.854Z",
+    "publishedAt": "2026-12-02T01:04:29.393Z"
+  },
+  {
+    "id": "EXAM-MX5F9II0-TXTX",
+    "title": "2026年IPD3.0AI骨干知识认证考试",
+    "dept": "AI数据与应用部",
+    "duration": 30,
+    "counts": {
+      "single": 10,
+      "multiple": 20,
+      "judge": 10,
+      "fill": 10
+    },
+    "status": "published",
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "fullScore": 100,
+    "startAt": "2026-12-02T01:03:00.000Z",
+    "endAt": "2026-12-10T01:03:00.000Z",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-12-02T01:03:16.200Z",
+    "publishedAt": "2026-12-02T01:03:18.090Z"
+  },
+  {
+    "id": "EXAM-MWSVHNPH-TVS6",
+    "title": "IPD3.0第一季度知识认证考试",
+    "dept": "AI数据与应用部",
+    "duration": 30,
+    "counts": {
+      "single": 10,
+      "multiple": 20,
+      "judge": 10,
+      "fill": 10
+    },
+    "status": "draft",
+    "perScore": 2,
+    "fullScore": 100,
+    "startAt": "",
+    "endAt": "",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-11-23T06:16:29.765Z",
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    }
+  },
+  {
+    "id": "EXAM-MWOC73CR-600Y",
+    "title": "2026年柠檬晋升IPD知识考试",
+    "dept": "全部",
+    "duration": 30,
+    "counts": {
+      "single": 10,
+      "multiple": 20,
+      "judge": 10,
+      "fill": 10
+    },
+    "status": "published",
+    "perScore": 2,
+    "fullScore": 100,
+    "startAt": "",
+    "endAt": "",
+    "createdBy": "u_wangwei",
+    "createdAt": "2026-11-20T02:05:19.419Z",
+    "publishedAt": "2026-11-20T02:05:24.822Z",
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    }
+  },
+  {
+    "id": "EXAM-MWMVSQTB-WI11",
+    "title": "2026年技术体系IPD知识竞赛",
+    "dept": "全部",
+    "duration": 30,
+    "counts": {
+      "single": 18,
+      "multiple": 12,
+      "judge": 9,
+      "fill": 6
+    },
+    "status": "published",
+    "perScore": 2,
+    "fullScore": 90,
+    "startAt": "",
+    "endAt": "",
+    "createdBy": "u_admin",
+    "createdAt": "2026-11-19T01:38:29.951Z",
+    "publishedAt": "2026-11-19T01:38:33.276Z",
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    }
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "DOC-MX5ERM24-ZJDD",
+    "name": "1",
+    "type": "paste",
+    "enabled": true,
+    "createdAt": "2026-12-02T00:49:21.004Z",
+    "createdBy": "u_wangwei",
+    "size": 11,
+    "updatedAt": "2026-12-02T01:00:00.898Z"
+  },
+  {
+    "id": "DOC-MWXCD37H-H1ZR",
+    "name": "AI智能体产业发展趋势及未来展望（阿里第一位）.pdf",
+    "type": "pdf",
+    "enabled": true,
+    "ocr": true,
+    "desc": "OCR 识别 17 页，共 13514 字",
+    "createdAt": "2026-11-26T09:19:54.749Z",
+    "createdBy": "u_wangwei",
+    "size": 13514
+  },
+  {
+    "id": "DOC-MWX967GK-3JFS",
+    "name": "251019-工业设计大会-新时代工业智能体探索实践-韩鹏（休息后第二位）.pdf",
+    "type": "pdf",
+    "enabled": true,
+    "ocr": true,
+    "desc": "OCR 识别 43 页，共 19525 字",
+    "createdAt": "2026-11-26T07:50:34.820Z",
+    "createdBy": "u_wangwei",
+    "size": 19525
+  },
+  {
+    "id": "DOC-MWT18IJZ-KK6X",
+    "name": "IPD新人培训FAQ.txt",
+    "type": "txt",
+    "enabled": true,
+    "createdAt": "2026-11-23T08:57:20.879Z",
+    "createdBy": "u_admin",
+    "size": 656
+  },
+  {
+    "id": "DOC-MWT0MR1B-OLVC",
+    "name": "IPD考试.pdf",
+    "type": "pdf",
+    "enabled": true,
+    "seed": true,
+    "desc": "由题库原文引用（sourceQuote）自动归集，共 416 条切片",
+    "createdAt": "2026-11-23T08:40:25.439Z",
+    "createdBy": "system",
+    "size": 57316
+  }
+]

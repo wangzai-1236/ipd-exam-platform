@@ -1,0 +1,162 @@
+[
+  {
+    "id": "u_leader",
+    "name": "钟鸿森",
+    "role": "admin",
+    "dept": "人力资源部",
+    "password": "leader123",
+    "createdAt": "2026-11-19",
+    "roles": [
+      "admin"
+    ],
+    "system": "职能体系",
+    "phone": "13900001001"
+  },
+  {
+    "id": "u_zhang",
+    "name": "张大哈",
+    "role": "employee",
+    "dept": "制造中心",
+    "password": "123456",
+    "createdAt": "2026-11-19",
+    "roles": [
+      "employee"
+    ],
+    "system": "制造体系",
+    "phone": "13900001002"
+  },
+  {
+    "id": "u_wangwei",
+    "name": "王伟",
+    "role": "employee",
+    "dept": "AI数据与应用部",
+    "password": "Wangwei@2026",
+    "createdAt": "2026-11-19",
+    "roles": [
+      "employee",
+      "admin",
+      "superadmin"
+    ],
+    "system": "技术体系",
+    "phone": "15865432356"
+  },
+  {
+    "id": "u_admin",
+    "name": "培训管理员",
+    "role": "admin",
+    "dept": "数字产品部",
+    "password": "admin123",
+    "createdAt": "2026-11-19",
+    "roles": [
+      "admin",
+      "superadmin"
+    ],
+    "system": "技术体系",
+    "phone": "13900001003"
+  },
+  {
+    "id": "u_baixiaochun",
+    "createdAt": "2026-11-19",
+    "name": "白小纯",
+    "system": "技术体系",
+    "dept": "大模型开发部",
+    "phone": "18865432398",
+    "roles": [
+      "admin"
+    ],
+    "role": "admin",
+    "password": "Baixiaochun@2026"
+  },
+  {
+    "id": "u_chenligen",
+    "createdAt": "2026-11-19",
+    "name": "陈礼根",
+    "system": "营销体系",
+    "dept": "电子商务本部",
+    "phone": "18567437238",
+    "roles": [
+      "employee"
+    ],
+    "role": "employee",
+    "password": "Chenligen@2026"
+  },
+  {
+    "id": "u_lily",
+    "name": "李丽",
+    "system": "技术体系",
+    "dept": "研发中心",
+    "phone": "13900001004",
+    "roles": [
+      "employee"
+    ],
+    "role": "employee",
+    "password": "123456",
+    "createdAt": "2026-11-19",
+    "createdBy": "系统"
+  },
+  {
+    "id": "u_chenxi",
+    "name": "陈曦",
+    "role": "employee",
+    "roles": [
+      "employee"
+    ],
+    "dept": "市场部",
+    "system": "营销体系",
+    "phone": "13900002001",
+    "password": "123456",
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "u_liuyang",
+    "name": "刘洋",
+    "role": "employee",
+    "roles": [
+      "employee"
+    ],
+    "dept": "供应链中心",
+    "system": "制造体系",
+    "phone": "13900002002",
+    "password": "123456",
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "u_zhaomin",
+    "name": "赵敏",
+    "role": "employee",
+    "roles": [
+      "employee"
+    ],
+    "dept": "质量管理部",
+    "system": "制造体系",
+    "phone": "13900002003",
+    "password": "123456",
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "u_sunhao",
+    "name": "孙浩",
+    "role": "employee",
+    "roles": [
+      "employee"
+    ],
+    "dept": "财务中心",
+    "system": "职能体系",
+    "phone": "13900002004",
+    "password": "123456",
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "u_zhouyu",
+    "name": "周雨",
+    "role": "employee",
+    "roles": [
+      "employee"
+    ],
+    "dept": "客户服务部",
+    "system": "服务体系",
+    "phone": "13900002005",
+    "password": "123456",
+    "createdAt": "2026-11-20"
+  }
+]

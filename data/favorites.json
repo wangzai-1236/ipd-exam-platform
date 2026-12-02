@@ -1,0 +1,87 @@
+[
+  {
+    "id": "FAV-MX4BGUL8-ZHOT",
+    "userId": "u_wangwei",
+    "qid": "GS0074",
+    "createdAt": "2026-12-01T06:29:13.820Z",
+    "source": "daily"
+  },
+  {
+    "id": "FAV-MWX6H8S4-XKC9",
+    "userId": "u_wangwei",
+    "qid": "Q0012",
+    "createdAt": "2026-11-26T06:35:10.900Z",
+    "source": "cards",
+    "answerSnapshot": {
+      "userAnswer": "产品线总经理",
+      "right": false,
+      "at": "2026-11-26T06:35:10.900Z"
+    }
+  },
+  {
+    "id": "FAV-MWN544TE-HO5X",
+    "userId": "u_admin",
+    "qid": "Q0017",
+    "createdAt": "2026-11-19T05:59:17.858Z"
+  },
+  {
+    "id": "FAV-PRESET-02",
+    "userId": "u_wangwei",
+    "qid": "Q0028",
+    "createdAt": "2026-11-20T02:10:00.000Z",
+    "answerSnapshot": {
+      "userAnswer": "正确",
+      "right": true,
+      "at": "2026-11-20T02:10:00.000Z"
+    },
+    "source": "daily"
+  },
+  {
+    "id": "FAV-PRESET-03",
+    "userId": "u_wangwei",
+    "qid": "Q0017",
+    "createdAt": "2026-11-20T02:35:00.000Z",
+    "answerSnapshot": {
+      "userAnswer": "A,C",
+      "right": false,
+      "at": "2026-11-20T02:35:00.000Z"
+    },
+    "source": "exam"
+  },
+  {
+    "id": "FAV-PRESET-04",
+    "userId": "u_wangwei",
+    "qid": "Q0011",
+    "createdAt": "2026-11-19T09:20:00.000Z",
+    "answerSnapshot": {
+      "userAnswer": "B",
+      "right": true,
+      "at": "2026-11-19T09:20:00.000Z"
+    },
+    "source": "chapter"
+  },
+  {
+    "id": "FAV-PRESET-05",
+    "userId": "u_wangwei",
+    "qid": "Q0262",
+    "createdAt": "2026-11-19T14:05:00.000Z",
+    "answerSnapshot": {
+      "userAnswer": "EOX",
+      "right": false,
+      "at": "2026-11-19T14:05:00.000Z"
+    },
+    "source": "cards"
+  },
+  {
+    "id": "FAV-PRESET-06",
+    "userId": "u_wangwei",
+    "qid": "Q0030",
+    "createdAt": "2026-11-18T16:40:00.000Z",
+    "answerSnapshot": {
+      "userAnswer": "正确",
+      "right": true,
+      "at": "2026-11-18T16:40:00.000Z"
+    },
+    "source": "daily"
+  }
+]
