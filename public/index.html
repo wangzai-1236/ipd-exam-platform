@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IPD3.0全员智能练考平台</title>
 <link rel="stylesheet" href="/styles.css">
+<script>
+  // 未登录直接跳转登录页（避免先渲染首页再弹登录框）
+  (function(){
+    try{
+      var u=localStorage.getItem('ipd_user')||sessionStorage.getItem('ipd_user');
+      if(!u){location.replace('/login.html');}
+    }catch(e){}
+  })();
+</script>
 </head>
 <body>
 <div class="wrap">

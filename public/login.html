@@ -101,6 +101,15 @@ body{font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;min-he
 .feature:hover .fnum{opacity:.3;transform:translateX(-2px)}
 @media(max-width:1180px){.feature .fnum{font-size:26px}}
 </style>
+<script>
+  // 已登录则直接进首页，避免重复停留在登录页
+  (function(){
+    try{
+      var u=localStorage.getItem('ipd_user')||sessionStorage.getItem('ipd_user');
+      if(u){location.replace('/index.html');}
+    }catch(e){}
+  })();
+</script>
 </head>
 <body>
 <div class="login-page">
