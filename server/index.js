@@ -1031,7 +1031,9 @@ async function api(req,res,url){
       return {type:t,name:TYPE_N[t],total:x.total,right:x.right,rate:x.total?Math.round(x.right/x.total*100):0};});
     // 部门维度
     const emp=users.filter(u=>u.role==='employee');
-    const activeIds=new Set(recs.map(r=>r.userId));
+    // 参与度只算员工：分子须排除管理员账号的练习记录，否则会出现 >100%
+    const empIds=new Set(emp.map(u=>u.id));
+    const activeIds=new Set(recs.map(r=>r.userId).filter(id=>empIds.has(id)));
     const dmap={};
     emp.forEach(u=>{const d=u.dept||'未分配';if(!dmap[d])dmap[d]={users:0,records:0,sumRate:0};dmap[d].users++;});
     recs.forEach(r=>{const u=emp.find(x=>x.id===r.userId);if(!u)return;const d=u.dept||'未分配';

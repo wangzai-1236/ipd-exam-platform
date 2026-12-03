@@ -1,5 +1,1802 @@
 [
   {
+    "id": "REC-MX6ULPNK-V235",
+    "userId": "u_wangwei",
+    "mode": "exam",
+    "examId": "EXAM-MX5FB19P-FCMD",
+    "source": "exam-official",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 2,
+    "fullScore": 100,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 6,
+    "total": 3,
+    "right": 1,
+    "rate": 33,
+    "paperMeta": [
+      {
+        "qid": "GS0045",
+        "type": "single"
+      },
+      {
+        "qid": "Q0185",
+        "type": "single"
+      },
+      {
+        "qid": "GS0107",
+        "type": "single"
+      },
+      {
+        "qid": "Q0258",
+        "type": "single"
+      },
+      {
+        "qid": "GS0136",
+        "type": "single"
+      },
+      {
+        "qid": "GS0003",
+        "type": "single"
+      },
+      {
+        "qid": "Q0226",
+        "type": "single"
+      },
+      {
+        "qid": "Q0229",
+        "type": "single"
+      },
+      {
+        "qid": "Q0159",
+        "type": "single"
+      },
+      {
+        "qid": "GS0089",
+        "type": "single"
+      },
+      {
+        "qid": "Q0047",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0014",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0048",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0094",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0003",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0046",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0074",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0005",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0026",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0009",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0060",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0002",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0061",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0054",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0051",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0066",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0113",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0212",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0016",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0031",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0243",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0065",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0028",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0178",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0035",
+        "type": "judge"
+      },
+      {
+        "qid": "Q0095",
+        "type": "judge"
+      },
+      {
+        "qid": "Q0108",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0043",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0039",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0102",
+        "type": "judge"
+      },
+      {
+        "qid": "Q0289",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0064",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0054",
+        "type": "fill"
+      },
+      {
+        "qid": "Q0293",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0154",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0150",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0020",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0021",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0022",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0084",
+        "type": "fill"
+      }
+    ],
+    "answers": [
+      {
+        "qid": "GS0045",
+        "question": "“计划决策评审点”对应的英文缩写是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": "D",
+        "right": true,
+        "explanation": "第4页术语表：PDCP = Project Decision Checkpoint = 计划决策评审点。",
+        "sourcePage": 4,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第4页课件：第4页术语表：PDCP = Project Decision Checkpoint = 计划决策评审点。",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      },
+      {
+        "qid": "Q0185",
+        "question": "老板电器 IPMS 发展的“阶段一（体系导入前期）”对应时间是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": "A",
+        "right": false,
+        "explanation": "第58页：阶段一体系导入前期 2006—2022，以营销板块整合拉动，建立初步标准化系统化上市管理流程。",
+        "sourcePage": 58,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "老板电器IPMS发展历程\nROBAM老板|你的AI烹饪伙伴\n杭州老板电器2489王伟\n阶段三\n体系升级\n(IPMS2.0)\n2025.7——\nIPMS对齐IPD3.0，对流程、组织（上市\n团队与GR评审组）、IT进行全面重构，\n实现产品从开发到上市的完整端到端经\n营闭环。\n41089王伟\n阶段二体系初建\n(IPMS1.0)\n2023.92025.7\n阶段一体系导入前期\n首次引进落地IPMS1.0流程，搭建独立上\n2006—2022\n市管理体系，实现多品类标准化上市作战；\n配套建立GR上市评审机制；建立专业岗\n以营销板块整合拉动，建立初步标准化、系统\n位划分，但IPMS与IPD流程未形成深度\n化上市管理流程；仅依靠制造、销售、市场各\n互锁。\n模块基于项目时间线点对点配合；上市动作靠\n节点咬合推进，部门负责制、但标准化作战体\n系未成形，协同依赖人工对齐，多品类上市成\n果随机性强。\n杭州老板电器241089王伟",
+        "chapter": "流程与阶段门禁",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      },
+      {
+        "qid": "GS0107",
+        "question": "在 IPD 管理与实践中，下列说法正确的是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "C",
+        "right": false,
+        "explanation": "第24页课件：IRB主要职责：审批公司/各产品线SP与BP、审批相关年度预算、审议跨产品线投资、任命IPMT成员、对争议仲裁决策等。",
+        "sourcePage": 24,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第24页课件原文",
+        "chapter": "组织结构与角色",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      }
+    ],
+    "createdAt": "2026-12-03T01:00:25.760Z"
+  },
+  {
+    "id": "REC-MX6UJ44X-DCQH",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 56,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 6,
+    "total": 3,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [
+      {
+        "qid": "GM0029",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0078",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0032",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0091",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0062",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0040",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0074",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0047",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0070",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0074",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0085",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0016",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0035",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0022",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0049",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0024",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0067",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0050",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0045",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0042",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0038",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0095",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0080",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0087",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0014",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0006",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0052",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0093",
+        "type": "multiple"
+      }
+    ],
+    "answers": [
+      {
+        "qid": "GM0029",
+        "question": "从 IPD 视角看产品定级，下列说法成立的有哪些？（多选（可多选））",
+        "type": "multiple",
+        "score": 2,
+        "userAnswer": "B",
+        "correct": [
+          "A",
+          "B"
+        ],
+        "right": false,
+        "explanation": "依据课件原文：Charter是与IPMT签署的用于承诺项目需求及目标的文档；RAT 评审“无争议”是指全体评审成员 2/3 意见一致；RAT 主任拥有一票否决权。",
+        "sourcePage": 5,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第5页课件原文",
+        "chapter": "术语与总览",
+        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
+      },
+      {
+        "qid": "GM0078",
+        "question": "就生命周期管理而言，以下表述正确的有哪些？（多选（依据课件原文））",
+        "type": "multiple",
+        "score": 2,
+        "userAnswer": "B",
+        "correct": [
+          "A",
+          "C"
+        ],
+        "right": false,
+        "explanation": "依据课件原文：后三项分别是 IPMS、IRB、IPMT 的缩写；STR=软件技术评审，主要为软件需求及研发计划评审、UI交互模拟评审、敏捷项目验证评审与回顾。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第3页课件原文",
+        "chapter": "术语与总览",
+        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
+      },
+      {
+        "qid": "GM0032",
+        "question": "关于共用基础模块的原则或机制，正确的有哪些？（多选（审慎判断））",
+        "type": "multiple",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": [
+          "C",
+          "A"
+        ],
+        "right": false,
+        "explanation": "依据课件原文：IPD = Integrated Product Development = 集成产品开发；平衡计分卡从财务、客户、内部业务、学习与成长四方面设计指标。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第3页课件原文",
+        "chapter": "术语与总览",
+        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:58:24.561Z"
+  },
+  {
+    "id": "REC-MX6UJ2UE-1AEU",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "GM0032",
+        "question": "关于共用基础模块的原则或机制，正确的有哪些？（多选（审慎判断））",
+        "type": "multiple",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": [
+          "C",
+          "A"
+        ],
+        "right": false,
+        "explanation": "依据课件原文：IPD = Integrated Product Development = 集成产品开发；平衡计分卡从财务、客户、内部业务、学习与成长四方面设计指标。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第3页课件原文",
+        "chapter": "术语与总览",
+        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:58:22.886Z"
+  },
+  {
+    "id": "REC-MX6UJ1NT-FH9G",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "GM0078",
+        "question": "就生命周期管理而言，以下表述正确的有哪些？（多选（依据课件原文））",
+        "type": "multiple",
+        "score": 2,
+        "userAnswer": "B",
+        "correct": [
+          "A",
+          "C"
+        ],
+        "right": false,
+        "explanation": "依据课件原文：后三项分别是 IPMS、IRB、IPMT 的缩写；STR=软件技术评审，主要为软件需求及研发计划评审、UI交互模拟评审、敏捷项目验证评审与回顾。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第3页课件原文",
+        "chapter": "术语与总览",
+        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:58:21.353Z"
+  },
+  {
+    "id": "REC-MX6UJ0GF-BSHG",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "GM0029",
+        "question": "从 IPD 视角看产品定级，下列说法成立的有哪些？（多选（可多选））",
+        "type": "multiple",
+        "score": 2,
+        "userAnswer": "B",
+        "correct": [
+          "A",
+          "B"
+        ],
+        "right": false,
+        "explanation": "依据课件原文：Charter是与IPMT签署的用于承诺项目需求及目标的文档；RAT 评审“无争议”是指全体评审成员 2/3 意见一致；RAT 主任拥有一票否决权。",
+        "sourcePage": 5,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第5页课件原文",
+        "chapter": "术语与总览",
+        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:58:19.791Z"
+  },
+  {
+    "id": "REC-MX6UIS30-1N5B",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 4,
+    "fullScore": 186,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 17,
+    "total": 4,
+    "right": 2,
+    "rate": 50,
+    "paperMeta": [
+      {
+        "qid": "GS0030",
+        "type": "single"
+      },
+      {
+        "qid": "GS0071",
+        "type": "single"
+      },
+      {
+        "qid": "Q0061",
+        "type": "single"
+      },
+      {
+        "qid": "Q0065",
+        "type": "single"
+      },
+      {
+        "qid": "GS0032",
+        "type": "single"
+      },
+      {
+        "qid": "GS0002",
+        "type": "single"
+      },
+      {
+        "qid": "GS0001",
+        "type": "single"
+      },
+      {
+        "qid": "GS0041",
+        "type": "single"
+      },
+      {
+        "qid": "Q0071",
+        "type": "single"
+      },
+      {
+        "qid": "GS0125",
+        "type": "single"
+      },
+      {
+        "qid": "GS0065",
+        "type": "single"
+      },
+      {
+        "qid": "GS0114",
+        "type": "single"
+      },
+      {
+        "qid": "GS0070",
+        "type": "single"
+      },
+      {
+        "qid": "GS0037",
+        "type": "single"
+      },
+      {
+        "qid": "Q0008",
+        "type": "single"
+      },
+      {
+        "qid": "GS0006",
+        "type": "single"
+      },
+      {
+        "qid": "GS0199",
+        "type": "single"
+      },
+      {
+        "qid": "GS0035",
+        "type": "single"
+      },
+      {
+        "qid": "GS0003",
+        "type": "single"
+      },
+      {
+        "qid": "GS0063",
+        "type": "single"
+      },
+      {
+        "qid": "Q0080",
+        "type": "single"
+      },
+      {
+        "qid": "GS0028",
+        "type": "single"
+      },
+      {
+        "qid": "GS0012",
+        "type": "single"
+      },
+      {
+        "qid": "GS0178",
+        "type": "single"
+      },
+      {
+        "qid": "Q0078",
+        "type": "single"
+      },
+      {
+        "qid": "GS0036",
+        "type": "single"
+      },
+      {
+        "qid": "GS0075",
+        "type": "single"
+      },
+      {
+        "qid": "GS0017",
+        "type": "single"
+      },
+      {
+        "qid": "Q0068",
+        "type": "single"
+      },
+      {
+        "qid": "GS0014",
+        "type": "single"
+      },
+      {
+        "qid": "GS0106",
+        "type": "single"
+      },
+      {
+        "qid": "Q0010",
+        "type": "single"
+      },
+      {
+        "qid": "GS0191",
+        "type": "single"
+      },
+      {
+        "qid": "GS0104",
+        "type": "single"
+      },
+      {
+        "qid": "GS0007",
+        "type": "single"
+      },
+      {
+        "qid": "Q0079",
+        "type": "single"
+      },
+      {
+        "qid": "GS0016",
+        "type": "single"
+      },
+      {
+        "qid": "GS0013",
+        "type": "single"
+      },
+      {
+        "qid": "GS0018",
+        "type": "single"
+      },
+      {
+        "qid": "GS0185",
+        "type": "single"
+      },
+      {
+        "qid": "Q0072",
+        "type": "single"
+      },
+      {
+        "qid": "GS0043",
+        "type": "single"
+      },
+      {
+        "qid": "Q0005",
+        "type": "single"
+      },
+      {
+        "qid": "Q0007",
+        "type": "single"
+      },
+      {
+        "qid": "GS0061",
+        "type": "single"
+      },
+      {
+        "qid": "GS0033",
+        "type": "single"
+      },
+      {
+        "qid": "GS0046",
+        "type": "single"
+      },
+      {
+        "qid": "GS0086",
+        "type": "single"
+      },
+      {
+        "qid": "Q0081",
+        "type": "single"
+      },
+      {
+        "qid": "GS0094",
+        "type": "single"
+      },
+      {
+        "qid": "Q0001",
+        "type": "single"
+      },
+      {
+        "qid": "GS0192",
+        "type": "single"
+      },
+      {
+        "qid": "GS0200",
+        "type": "single"
+      },
+      {
+        "qid": "GS0076",
+        "type": "single"
+      },
+      {
+        "qid": "Q0064",
+        "type": "single"
+      },
+      {
+        "qid": "GS0005",
+        "type": "single"
+      },
+      {
+        "qid": "GS0044",
+        "type": "single"
+      },
+      {
+        "qid": "GS0087",
+        "type": "single"
+      },
+      {
+        "qid": "GS0097",
+        "type": "single"
+      },
+      {
+        "qid": "GS0073",
+        "type": "single"
+      },
+      {
+        "qid": "GS0029",
+        "type": "single"
+      },
+      {
+        "qid": "GS0190",
+        "type": "single"
+      },
+      {
+        "qid": "GS0111",
+        "type": "single"
+      },
+      {
+        "qid": "GS0072",
+        "type": "single"
+      },
+      {
+        "qid": "GS0175",
+        "type": "single"
+      },
+      {
+        "qid": "GS0064",
+        "type": "single"
+      },
+      {
+        "qid": "GS0108",
+        "type": "single"
+      },
+      {
+        "qid": "Q0006",
+        "type": "single"
+      },
+      {
+        "qid": "GS0088",
+        "type": "single"
+      },
+      {
+        "qid": "GS0197",
+        "type": "single"
+      },
+      {
+        "qid": "GS0123",
+        "type": "single"
+      },
+      {
+        "qid": "Q0069",
+        "type": "single"
+      },
+      {
+        "qid": "GS0124",
+        "type": "single"
+      },
+      {
+        "qid": "GS0058",
+        "type": "single"
+      },
+      {
+        "qid": "Q0077",
+        "type": "single"
+      },
+      {
+        "qid": "GS0047",
+        "type": "single"
+      },
+      {
+        "qid": "GS0045",
+        "type": "single"
+      },
+      {
+        "qid": "Q0066",
+        "type": "single"
+      },
+      {
+        "qid": "GS0066",
+        "type": "single"
+      },
+      {
+        "qid": "GS0015",
+        "type": "single"
+      },
+      {
+        "qid": "GS0031",
+        "type": "single"
+      },
+      {
+        "qid": "Q0002",
+        "type": "single"
+      },
+      {
+        "qid": "GS0034",
+        "type": "single"
+      },
+      {
+        "qid": "GS0008",
+        "type": "single"
+      },
+      {
+        "qid": "GS0198",
+        "type": "single"
+      },
+      {
+        "qid": "GS0062",
+        "type": "single"
+      },
+      {
+        "qid": "GS0074",
+        "type": "single"
+      },
+      {
+        "qid": "GS0059",
+        "type": "single"
+      },
+      {
+        "qid": "GS0060",
+        "type": "single"
+      },
+      {
+        "qid": "GS0004",
+        "type": "single"
+      },
+      {
+        "qid": "Q0073",
+        "type": "single"
+      },
+      {
+        "qid": "GS0057",
+        "type": "single"
+      },
+      {
+        "qid": "GS0042",
+        "type": "single"
+      }
+    ],
+    "answers": [
+      {
+        "qid": "GS0030",
+        "question": "“集成产品开发”对应的英文缩写是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": "D",
+        "right": true,
+        "explanation": "第3页术语表：IPD = Integrated Product Development = 集成产品开发。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第3页课件：第3页术语表：IPD = Integrated Product Development = 集成产品开发。",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      },
+      {
+        "qid": "GS0071",
+        "question": "IPD 术语中，“WBS”的英文全称是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "A",
+        "right": true,
+        "explanation": "第5页术语表：WBS = Work Breakdown Structure。",
+        "sourcePage": 5,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第5页课件：第5页术语表：WBS = Work Breakdown Structure。",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      },
+      {
+        "qid": "Q0061",
+        "question": "本次《IPD3.0流程培训》的全称主题是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": "A",
+        "right": false,
+        "explanation": "第1页封面：课程为“IPD3.0流程培训”，副标题“以IPD3.0为牵引，打造超级爆品”。",
+        "sourcePage": 1,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "ROBAM老板\n你的AI烹饪伙伴\n杭州老板电器241089 王伟\nIPD3.0流程培训\n以IPD3.0为牵引，打造超级爆品\n杭州老板电器241089王伟",
+        "chapter": "术语与总览",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      },
+      {
+        "qid": "Q0065",
+        "question": "TRG（技术评审小组）的组成与职责是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "C",
+        "correct": "A",
+        "right": false,
+        "explanation": "第3页：TRG由各领域技术专家组成，针对技术方案、设计文档等开展专业评审，提供专业支持，识别技术缺陷与风险。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "术语与定义\nROBAM老板1你的AI烹饪伙伴\n墨2489王伟\n术语\n英文全称\n中文全称\n名词解释\nIntegrated Product\n关于产品开发的一种理念与方法，它强调以市场需求作为产品开发的驱动力，将产品开发作为一项投资\nIPD\n集成产品开发\nDevelopment\n来管理。\nIntegrated Product Marketing\nIPMS\n集成产品市场营销服IPMS体系是围绕单产品项目，从产品的市场机会点生成到生命周期结束的全流程市场操盘管理体系。\nandSales&amp;Service\nIRB是IPD体系的重要组成部分，是公司技术、产品与解决方案的投资决策及全生命周期管理的最高决\nIRB\nInvestmentReviewBoard\n投资决策评审委员会\n策机构。\n是IPD体系中的产品投资决策评审机构，对各产品线运作进行指导和监控，并推动各产品线、研发、市\nIntegrated Portfolio\nIPMT\n集成组合管理团队\n场、销售、服务和供应链等部门全流程的协作，负责各产品线授权范围内的产品和解决方案的投资决策\nManagement Team\n和全生命周期管理。\nRAT\nRequirementAnalysisTeam\n需求分析团队\n深度挖掘并结构化市场需求，将模糊的用户诉求转化为可执行的产品需求，确保研发与市场\n制定产品线技术及市场发展的长期路标（Roadmap），明确未来3-5年的技术演进、产品迭亻\nRDT\nRoadmapDevelopmentTeam\n产品路标开发团队\n进入策略。\nSuper Product Development\n是IPD体系中的核心跨职能团队，负责从启动到产品生命周期的全流程端到端管理，确保产品在质量、\nSPDT\n超级产品开发团队\n开发质费Team\n成本、进度上达到最优平衡。\n发质\nCharter（项目任务\n项目任务书开发流程的执行运作团队，负责制定项目任务书，对产品开发的目标、范围、策略、关键里\nCDT\nCharterDevelopmentTeam\n书）开发团队\n程碑等进行明确和规划。\n是产品开发的具体实施团队，也是一个由各职能部门代表组成的跨部门团队，在项目开始时成立、产品\nPDT\nProduct Development Team\n产品开发团队\n上市或项目取消时解散。\n产品生命周期\n围绕产品生命周期进行执行的组织，通过协调研发、生产、营销、供应链等部门，确保产品在上市后到\nLMT\nLife Cycle Management Team\n管理团队\n退市的各个阶段实现价值最大化，同时控制成本与风险。\n由各领域技术专家组成，针对技术方案、设计文档等开展专业评审，提供专业支持，识别技术缺陷与风\nTRG\nTechnical ReviewGroup\n技术评审小组\n险。\n杭州老",
+        "chapter": "术语与总览",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:58:08.940Z"
+  },
+  {
+    "id": "REC-MX6UIOYW-AXYA",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "Q0065",
+        "question": "TRG（技术评审小组）的组成与职责是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "C",
+        "correct": "A",
+        "right": false,
+        "explanation": "第3页：TRG由各领域技术专家组成，针对技术方案、设计文档等开展专业评审，提供专业支持，识别技术缺陷与风险。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "术语与定义\nROBAM老板1你的AI烹饪伙伴\n墨2489王伟\n术语\n英文全称\n中文全称\n名词解释\nIntegrated Product\n关于产品开发的一种理念与方法，它强调以市场需求作为产品开发的驱动力，将产品开发作为一项投资\nIPD\n集成产品开发\nDevelopment\n来管理。\nIntegrated Product Marketing\nIPMS\n集成产品市场营销服IPMS体系是围绕单产品项目，从产品的市场机会点生成到生命周期结束的全流程市场操盘管理体系。\nandSales&amp;Service\nIRB是IPD体系的重要组成部分，是公司技术、产品与解决方案的投资决策及全生命周期管理的最高决\nIRB\nInvestmentReviewBoard\n投资决策评审委员会\n策机构。\n是IPD体系中的产品投资决策评审机构，对各产品线运作进行指导和监控，并推动各产品线、研发、市\nIntegrated Portfolio\nIPMT\n集成组合管理团队\n场、销售、服务和供应链等部门全流程的协作，负责各产品线授权范围内的产品和解决方案的投资决策\nManagement Team\n和全生命周期管理。\nRAT\nRequirementAnalysisTeam\n需求分析团队\n深度挖掘并结构化市场需求，将模糊的用户诉求转化为可执行的产品需求，确保研发与市场\n制定产品线技术及市场发展的长期路标（Roadmap），明确未来3-5年的技术演进、产品迭亻\nRDT\nRoadmapDevelopmentTeam\n产品路标开发团队\n进入策略。\nSuper Product Development\n是IPD体系中的核心跨职能团队，负责从启动到产品生命周期的全流程端到端管理，确保产品在质量、\nSPDT\n超级产品开发团队\n开发质费Team\n成本、进度上达到最优平衡。\n发质\nCharter（项目任务\n项目任务书开发流程的执行运作团队，负责制定项目任务书，对产品开发的目标、范围、策略、关键里\nCDT\nCharterDevelopmentTeam\n书）开发团队\n程碑等进行明确和规划。\n是产品开发的具体实施团队，也是一个由各职能部门代表组成的跨部门团队，在项目开始时成立、产品\nPDT\nProduct Development Team\n产品开发团队\n上市或项目取消时解散。\n产品生命周期\n围绕产品生命周期进行执行的组织，通过协调研发、生产、营销、供应链等部门，确保产品在上市后到\nLMT\nLife Cycle Management Team\n管理团队\n退市的各个阶段实现价值最大化，同时控制成本与风险。\n由各领域技术专家组成，针对技术方案、设计文档等开展专业评审，提供专业支持，识别技术缺陷与风\nTRG\nTechnical ReviewGroup\n技术评审小组\n险。\n杭州老",
+        "chapter": "术语与总览",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:58:04.904Z"
+  },
+  {
+    "id": "REC-MX6UIMYV-K8JE",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "Q0061",
+        "question": "本次《IPD3.0流程培训》的全称主题是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": "A",
+        "right": false,
+        "explanation": "第1页封面：课程为“IPD3.0流程培训”，副标题“以IPD3.0为牵引，打造超级爆品”。",
+        "sourcePage": 1,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "ROBAM老板\n你的AI烹饪伙伴\n杭州老板电器241089 王伟\nIPD3.0流程培训\n以IPD3.0为牵引，打造超级爆品\n杭州老板电器241089王伟",
+        "chapter": "术语与总览",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:58:02.311Z"
+  },
+  {
+    "id": "REC-MX6UILE8-Z4QI",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 2,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 1,
+    "rate": 100,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "GS0071",
+        "question": "IPD 术语中，“WBS”的英文全称是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "A",
+        "right": true,
+        "explanation": "第5页术语表：WBS = Work Breakdown Structure。",
+        "sourcePage": 5,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第5页课件：第5页术语表：WBS = Work Breakdown Structure。",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:58:00.272Z"
+  },
+  {
+    "id": "REC-MX6UIH0D-7M4N",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "chapter",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 2,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 1,
+    "rate": 100,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "GS0030",
+        "question": "“集成产品开发”对应的英文缩写是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": "D",
+        "right": true,
+        "explanation": "第3页术语表：IPD = Integrated Product Development = 集成产品开发。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第3页课件：第3页术语表：IPD = Integrated Product Development = 集成产品开发。",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:57:54.589Z"
+  },
+  {
+    "id": "REC-MX6UFKO3-5DRH",
+    "userId": "u_chenligen",
+    "mode": "practice",
+    "examId": null,
+    "source": "daily",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 4,
+    "fullScore": 20,
+    "daily": true,
+    "dailyKey": "2026-12-03",
+    "duration": 17,
+    "total": 7,
+    "right": 2,
+    "rate": 29,
+    "paperMeta": [
+      {
+        "qid": "Q0224",
+        "type": "single"
+      },
+      {
+        "qid": "GS0087",
+        "type": "single"
+      },
+      {
+        "qid": "GS0126",
+        "type": "single"
+      },
+      {
+        "qid": "Q0138",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0234",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0046",
+        "type": "multiple"
+      },
+      {
+        "qid": "GJ0051",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0118",
+        "type": "judge"
+      },
+      {
+        "qid": "GF0105",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0071",
+        "type": "fill"
+      }
+    ],
+    "answers": [
+      {
+        "qid": "Q0224",
+        "question": "GR 评审专家应在收到预审材料后多长时间内完成反馈？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "A",
+        "right": true,
+        "explanation": "第76页：专家收到预审材料后，需在1个工作日内完成反馈并回复，确保时效性。",
+        "sourcePage": 76,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "GR评审专家职责：全程参与、\n专业把关\nROBAM老板1享受幼造\n格板电器24089王伟\n02评审中\nDuringReview\n01评审前\n03评审后\nPre-review\nPost-review\n√按时参会：准时出席评审会议，\n保证评审流程顺畅进行。9\n预审反馈\n器2410\n专业提问：结合行业经验与专\n收到预审材料后，需在1个工作日内\n及时签字确认\n完成反馈并回复，确保时效性。\n业知识不提出有针对性、有深度的\n专业评审意见。鼓励针对多位专家\n评审会议结束后，需在1个工作日内\n提前审阅\n的评审意见综合形成具体闭环建\n完成对评审会纪要的签字确认，确\n议一一到责任人到闭环时间。\n仔细研读申报材料，发现关键问题\n保评审结果及时生效归档。\n或风险点及时反馈。\n参与表决：秉持客观公正原则，\n审慎、独立地行使投票表决权。\n州老板电器",
+        "chapter": "IPMS营销服",
+        "tip": "答对了。保持节奏，下一题。"
+      },
+      {
+        "qid": "GS0087",
+        "question": "IPD 术语中，“PCR”的英文全称是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "B",
+        "correct": "B",
+        "right": true,
+        "explanation": "第4页术语表：PCR = Project Change Request。",
+        "sourcePage": 4,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第4页课件：第4页术语表：PCR = Project Change Request。",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      },
+      {
+        "qid": "GS0126",
+        "question": "就“核心思想3“快速高效”强调：”这一内容，下列哪项说法符合 IPD 课件原文？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "B",
+        "correct": "C",
+        "right": false,
+        "explanation": "第13页课件：核心思想3“快速高效”强调：不求局部快速，但求整体快速；流程必须是端到端的流程。",
+        "sourcePage": 13,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第13页课件原文",
+        "chapter": "IPD核心思想",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      },
+      {
+        "qid": "Q0138",
+        "question": "关于 EDCP（早期销售决策评审点），下列说法正确的是？（多选）",
+        "type": "multiple",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": [
+          "A",
+          "B",
+          "C"
+        ],
+        "right": false,
+        "explanation": "第36页：EDCP针对要早期销售的产品，在TR5评审后开展；批准少量产品提前上市（不超正式上市第一年预计销量10%）；不适用则可裁剪。",
+        "sourcePage": 36,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "DCP点概览\nROBAM老板|你的AI烹饪伙伴\n器24089王伟\n61022\n51022\n时间\n阶段\n决策类型\n主要交付件\n决策团队\n决策结论\n开发\n开发质发管\n产品需求经RAT分析\nIPMT(产品线）\n采纳/不采纳(对于一些尚不明确、暂时无法给出\n需求管理阶段\n产品需求评审\n初始需求表\n评估后\nIRB(解决方案)\n结论的需求，应标识“挂起”，并定期审视。）\nIPMT（产品线）\n路标开发阶段\n产品规划表评审\n产品路标规划结束时\n产品规划表\n通过/不通过/重新评审\nIRB(解决方案)\n产品包需求及外观设\n初步产品包需求、产品外观\n通过/不通过/重新定向,提供到项目任务书前，所\n启动阶段 (自研)\n需求与外观评审(CDCP)\nIPMT\n计效果图完成时\n设计效果图\n需资金\n089\n产品选型评估及外观\n初步产品选型评估、产品外\n通过/不通过/重新定向，提供到项目任\n启动阶段 (非自研）\n产品选型决策评审\nIPMT\n观设计效果图\n设计效果图完成时\n需资金\n通过/不通过/重新定向,提供到PDCP前，所需资\n启动阶段\nCharter和初步商业计划\n项目任务书(Charter)\n启动一个新产品\nIPMT\n开发\n最终产品建议书和商业计划：\nIPMT\n开发\n产品开发阶段\n计划DCP (PDCP)\n计划阶段结束时\n通过/不通过/重新定向,提供到ADCP所需资金\n签署的PDCP\n产品有限进入市场（销售量\n早期销售DCP(EDCP)\nTR5之后\n产品开发阶段\nIPMT\n不超过正式上市第一年预计\n通过/不通过/重新定向，批准少量产品提前上市\n量的10%)\n产品加入市场、服务、发布\nIPMT\n产品开发阶段\n可获得性DCP(ADCP)\n发布阶段开始前\n通过/不通过/重新定向，批准产品上市\n和上市计划\n生命周期终止DCP(EOP\n产品退出计划：停止销售、\n生命周期阶段\nDCP, EOM DCP, EOS\n生命周期阶段\nIPMT\n通过/不通过/重新定向，批准产品退出\n停止生产、停止服务\nDCP)",
+        "chapter": "组织结构与角色",
+        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
+      },
+      {
+        "qid": "Q0234",
+        "question": "GR3 策略评审的评审要素包括？（多选）",
+        "type": "multiple",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "right": false,
+        "explanation": "第80页GR3评审要素：项目目标及分解、产品上市操盘策略、产品经营损益分析、项目风险及应对措施等。",
+        "sourcePage": 80,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "GR3-策略评审\nROBAM老板1享受幼造\n核心目标\n核心交付件：\n杭州老板电器24089王伟\n《产品操盘策略》\n验证上市策略的完整性和合理性，确保方向无误。\n上市操盘的顶层设计与策略，覆盖全维度规划。\nGR3\n评审要素\n项目目标及分解是否清晰、可落地\n项目目标及分解\n总体策略（主方向、重点市场及资源投入策略、目标分解、产品组合与定价、出样\n策略及目标）是否明确\n产品上市操盘策略：\n产品包装策略是否符合品牌定位与市场需求，具备差异化竞争力\n包含GTM总体策略（含主攻方向、重点市场及资源投入\n传播策略是否清晰可行，受众人群分析是否精准，传播方向是否与品牌调性一玫\n策略、目标分解、产品组合与定价策略）、产品包装策\n公关策略是否完备，能够有效支撑品牌形象与舆情管理\n略、传播策略、公关策略、道具策略、用户端概念测试\nSI道具策略是否具备终端可行性，能够有效提升产品展示与用户体验\n报告（如有）、促销策略、培训策略、服务策略\n用户运营的产品概念测试是否完成\n产品经营损益分析\n促销策略是否与产品操盘策略保持一致性，能够有效拉动销售\n上市操盘整体预算审视\n培训策略是否清晰，能够有效赋能终端团队，保障策略落地\n项自风险及应对措施\n10\n服务策略（安装、售后、客服）是否满足用户需求，能够提升用户满意度与口碑\n产品经营损益分析是否准确、可控，能够支撑项目决策\n12\n项目风险及应对措施是否全面、可行，能够有效保障项目顺利推进\n杭州老",
+        "chapter": "IPMS营销服",
+        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
+      },
+      {
+        "qid": "GJ0118",
+        "question": "表决方式按“不通过”>“重新定向”>“通过”的次序进行，由执行秘书现场统计票数，无弃权票。",
+        "type": "judge",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "正确",
+        "right": false,
+        "explanation": "第24页课件：表决方式按“不通过”>“重新定向”>“通过”的次序进行，由执行秘书现场统计票数，无弃权票。",
+        "sourcePage": 24,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第24页课件：第24页课件：表决方式按“不通过”>“重新定向”>“通过”的次序进行，由执行秘书现场统计票数，无弃权票。",
+        "chapter": "组织结构与角色",
+        "tip": "判断技巧：注意绝对化表述（\"必须\"\"所有\"\"仅\"），IPD 强调分阶段、分层决策，绝对化常是错的。"
+      },
+      {
+        "qid": "GJ0051",
+        "question": "PDT 是产品开发的具体实施团队",
+        "type": "judge",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "正确",
+        "right": false,
+        "explanation": "第3页：PDT 是产品开发的具体实施团队。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第3页课件：第3页：PDT 是产品开发的具体实施团队。",
+        "chapter": "术语与总览",
+        "tip": "判断技巧：注意绝对化表述（\"必须\"\"所有\"\"仅\"），IPD 强调分阶段、分层决策，绝对化常是错的。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:55:39.363Z"
+  },
+  {
+    "id": "REC-MX6UCF5K-HJF2",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "cards",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "Q0003",
+        "question": "以下哪一项不属于 IPD 的五个核心思想？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "C",
+        "correct": "D",
+        "right": false,
+        "explanation": "第10页列出五个核心思想：①把产品开发作为投资来管理；②基于市场/用户需求驱动；③快速高效地推出产品；④在设计中构筑质量和成本优势；⑤技术开发与产品开发分离。“最低价格抢占市场”不在其中。",
+        "sourcePage": 10,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "IPD的5个核心思想\nROBAM老板你的AI烹饪伙伴\n开发质管理&amp;161022\n开发质量管理&amp;161022\n杭州老板电器24089王伟\n把产品开发作为投资来管理\n基于市场/用户需求驱动的产品研发\n快速高效地推出产品\n电器241089\n开发质管理&amp;161022\n开发质费管理&amp;161022\n在设计中构筑质量和成本优势\n技术开发与产品开发分离\n杭州老板电器",
+        "chapter": "IPD核心思想",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:53:12.248Z"
+  },
+  {
+    "id": "REC-MX6UCCC5-98QS",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "cards",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 2,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 1,
+    "rate": 100,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "Q0002",
+        "question": "关于 IPD 的本质，下列说法正确的是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "A",
+        "right": true,
+        "explanation": "第7页原文：“IPD 强调以市场需求作为产品开发的驱动力……IPD 的本质是实现客户需求的商业变现。”",
+        "sourcePage": 7,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "IPD\n是什么？\nROBAM老板你的AI烹饪伙伴\n28161022\n电器24089王伟\n28161022\n(Integrated Product Development,简称lPD），是一套先进的、\n集成产品开发\n成熟的研\n发管理思想、\n模式和方法。\nIPD=\nPACE\nIBM等的实践\n华为等公司的最佳实践\n老板电器的实际情\n杭州老板电\nProduct And Cycle-time Excellence,\n产品及生命周期优化法，是对业界最佳的产品开发模式的提炼和集成\n开发质费管理&amp;161022\nIPD强调以市场需求作为产品开发的驱动力，将产品开发作为一项投资进行管理。IPD的本质是实\n现客户需求的商业变现\n杭州老",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:53:08.597Z"
+  },
+  {
+    "id": "REC-MX6UC8H8-L5S0",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "cards",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 2,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 1,
+    "right": 1,
+    "rate": 100,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "Q0001",
+        "question": "IPD 的英文全称是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "A",
+        "right": true,
+        "explanation": "第3页术语表：IPD = Integrated Product Development = 集成产品开发；后三项分别是 IPMS、IRB、IPMT 的缩写。",
+        "sourcePage": 3,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "术语与定义\nROBAM老板1你的AI烹饪伙伴\n墨2489王伟\n术语\n英文全称\n中文全称\n名词解释\nIntegrated Product\n关于产品开发的一种理念与方法，它强调以市场需求作为产品开发的驱动力，将产品开发作为一项投资\nIPD\n集成产品开发\nDevelopment\n来管理。\nIntegrated Product Marketing\nIPMS\n集成产品市场营销服IPMS体系是围绕单产品项目，从产品的市场机会点生成到生命周期结束的全流程市场操盘管理体系。\nandSales&amp;Service\nIRB是IPD体系的重要组成部分，是公司技术、产品与解决方案的投资决策及全生命周期管理的最高决\nIRB\nInvestmentReviewBoard\n投资决策评审委员会\n策机构。\n是IPD体系中的产品投资决策评审机构，对各产品线运作进行指导和监控，并推动各产品线、研发、市\nIntegrated Portfolio\nIPMT\n集成组合管理团队\n场、销售、服务和供应链等部门全流程的协作，负责各产品线授权范围内的产品和解决方案的投资决策\nManagement Team\n和全生命周期管理。\nRAT\nRequirementAnalysisTeam\n需求分析团队\n深度挖掘并结构化市场需求，将模糊的用户诉求转化为可执行的产品需求，确保研发与市场\n制定产品线技术及市场发展的长期路标（Roadmap），明确未来3-5年的技术演进、产品迭亻\nRDT\nRoadmapDevelopmentTeam\n产品路标开发团队\n进入策略。\nSuper Product Development\n是IPD体系中的核心跨职能团队，负责从启动到产品生命周期的全流程端到端管理，确保产品在质量、\nSPDT\n超级产品开发团队\n开发质费Team\n成本、进度上达到最优平衡。\n发质\nCharter（项目任务\n项目任务书开发流程的执行运作团队，负责制定项目任务书，对产品开发的目标、范围、策略、关键里\nCDT\nCharterDevelopmentTeam\n书）开发团队\n程碑等进行明确和规划。\n是产品开发的具体实施团队，也是一个由各职能部门代表组成的跨部门团队，在项目开始时成立、产品\nPDT\nProduct Development Team\n产品开发团队\n上市或项目取消时解散。\n产品生命周期\n围绕产品生命周期进行执行的组织，通过协调研发、生产、营销、供应链等部门，确保产品在上市后到\nLMT\nLife Cycle Management Team\n管理团队\n退市的各个阶段实现价值最大化，同时控制成本与风险。\n由各领域技术专家组成，针对技术方案、设计文档等开展专业评审，提供专业支持，识别技术缺陷与风\nTRG\nTechnical ReviewGroup\n技术评审小组\n险。\n杭州老",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:53:03.596Z"
+  },
+  {
+    "id": "REC-MX6UASYM-NX6H",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "challenge",
+    "sessionId": "CHAL-MX6UARRN-GJPL",
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 2,
+    "fullScore": 2,
+    "daily": false,
+    "dailyKey": null,
+    "duration": 0,
+    "total": 4,
+    "right": 1,
+    "rate": 25,
+    "paperMeta": [],
+    "answers": [
+      {
+        "qid": "GS0097",
+        "question": "“早期销售决策评审点”对应的英文缩写是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "D",
+        "correct": "B",
+        "right": false,
+        "explanation": "第4页术语表：EDCP=Early Decision Checkpoint=早期销售决策评审点。",
+        "sourcePage": 4,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第4页课件：第4页术语表：EDCP=Early Decision Checkpoint=早期销售决策评审点。",
+        "chapter": "术语与总览",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      },
+      {
+        "qid": "GM0095",
+        "question": "以下各项中，属于共用基础模块正确做法的有哪些？（多选（审慎判断））",
+        "type": "multiple",
+        "score": 2,
+        "userAnswer": "B",
+        "correct": [
+          "D",
+          "A"
+        ],
+        "right": false,
+        "explanation": "依据课件原文：E2E=End-to-End=端到端，是一种强调从开始到结束的全流程管理或连接的理念；GR7 为首销复盘评审，GR7A 为上市考核复盘评审。",
+        "sourcePage": 5,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第5页课件原文",
+        "chapter": "术语与总览",
+        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
+      },
+      {
+        "qid": "GJ0096",
+        "question": "DCP 包括 CDCP、PDCP、EDCP、ADCP 及生命周期终止 DCP（EOP/EOM/EOS DCP）。",
+        "type": "judge",
+        "score": 2,
+        "userAnswer": "正确",
+        "correct": "正确",
+        "right": true,
+        "explanation": "第4页课件：DCP 包括 CDCP、PDCP、EDCP、ADCP 及生命周期终止 DCP（EOP/EOM/EOS DCP）。",
+        "sourcePage": 4,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第4页课件：第4页课件：DCP 包括 CDCP、PDCP、EDCP、ADCP 及生命周期终止 DCP（EOP/EOM/EOS DCP）。",
+        "chapter": "术语与总览",
+        "tip": "答对了。保持节奏，下一题。"
+      },
+      {
+        "qid": "GF0014",
+        "question": "决策评审点的英文缩写是 ________。",
+        "type": "fill",
+        "score": 2,
+        "userAnswer": "1",
+        "correct": [
+          "DCP"
+        ],
+        "right": false,
+        "explanation": "第4页术语表：DCP = Decision Checkpoint = 决策评审点。",
+        "sourcePage": 4,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "第4页课件：第4页术语表：DCP = Decision Checkpoint = 决策评审点。",
+        "chapter": "术语与总览",
+        "tip": "填空技巧：术语类填空题答案通常在术语表页，记住英文缩写与中文全称的对应。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:51:56.830Z",
+    "updatedAt": "2026-12-03T00:52:07.032Z"
+  },
+  {
+    "id": "REC-MX6TA9BK-IRGS",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "daily",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 2,
+    "fullScore": 20,
+    "daily": true,
+    "dailyKey": "2026-12-03",
+    "duration": 3,
+    "total": 1,
+    "right": 1,
+    "rate": 100,
+    "paperMeta": [
+      {
+        "qid": "Q0248",
+        "type": "single"
+      },
+      {
+        "qid": "GS0052",
+        "type": "single"
+      },
+      {
+        "qid": "GS0024",
+        "type": "single"
+      },
+      {
+        "qid": "Q0052",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0009",
+        "type": "multiple"
+      },
+      {
+        "qid": "GM0040",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0204",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0176",
+        "type": "judge"
+      },
+      {
+        "qid": "GF0151",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0167",
+        "type": "fill"
+      }
+    ],
+    "answers": [
+      {
+        "qid": "Q0248",
+        "question": "IPMS“销售预测准确率”的计算模型是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "A",
+        "right": true,
+        "explanation": "第91页：销售预测准确率=1-实际首销前三月的月销/GR5预测月销，反映市场洞察与策略制定精准度，主要考核GTM代表，数据来源BI系统。",
+        "sourcePage": 91,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "绩效指标\nROBAM老板|你的AI烹饪伙伴\n序号\n指标名称\n指标说明\n计算模型\n统计周期\n主要考核对象\n数据来源\n杭州老板电器24089王伟\n销售预测准\n衡量上市前销量预测与实际达成一致性，\n1-实际首销前三月的月销-GR5预\nGTM代表\n考核期\nBI系统\n确率\n反映市场洞察、策略制定精准度。\n测月销/GR5预测月销。\n各代表关键交付物（GR点交付件提交、营\n各里程碑节点按时交付项数／总需\n上市交付成\n上市团队所有代\n项目里程\nIP\n销物料出街、培训开展、道具铺设等）按\n交付项数×100%（交付项根据\n功率\n碑点\n计划时间完成的比率，保障上市节奏顺畅。\nWBS定义）。\n老板电器\n考核期销售收入／考核期总费用\n聚焦产品上市考核期，相关营销费用，在\n上市考核\n费用效率\n上市团队所有代\n总费用取自产品执行方案签批的费\n期、季度、\n每个板块投入的产出效率，衡量资源使用\n财务报告\n(ROI)\n的经济性。\n用。\n半年度\n杭州老板电器241089王伟",
+        "chapter": "综合与案例",
+        "tip": "答对了。保持节奏，下一题。"
+      }
+    ],
+    "createdAt": "2026-12-03T00:23:31.760Z"
+  },
+  {
+    "id": "REC-MX6AKH93-7GXO",
+    "userId": "u_wangwei",
+    "mode": "practice",
+    "examId": null,
+    "source": "daily",
+    "sessionId": null,
+    "scores": {
+      "single": 2,
+      "multiple": 2,
+      "judge": 2,
+      "fill": 2
+    },
+    "perScore": 2,
+    "score": 0,
+    "fullScore": 20,
+    "daily": true,
+    "dailyKey": "2026-12-02",
+    "duration": 3,
+    "total": 1,
+    "right": 0,
+    "rate": 0,
+    "paperMeta": [
+      {
+        "qid": "Q0036",
+        "type": "single"
+      },
+      {
+        "qid": "Q0097",
+        "type": "single"
+      },
+      {
+        "qid": "GS0156",
+        "type": "single"
+      },
+      {
+        "qid": "GM0058",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0138",
+        "type": "multiple"
+      },
+      {
+        "qid": "Q0247",
+        "type": "multiple"
+      },
+      {
+        "qid": "GJ0108",
+        "type": "judge"
+      },
+      {
+        "qid": "GJ0149",
+        "type": "judge"
+      },
+      {
+        "qid": "GF0206",
+        "type": "fill"
+      },
+      {
+        "qid": "GF0034",
+        "type": "fill"
+      }
+    ],
+    "answers": [
+      {
+        "qid": "Q0036",
+        "question": "RAT（需求分析团队）对需求的管理方式是？",
+        "type": "single",
+        "score": 2,
+        "userAnswer": "A",
+        "correct": "B",
+        "right": false,
+        "explanation": "第26页：RAT 定位是对产品线相关需求进行端到端管理（收集、分析、分发、实现、验证、跟踪、关闭）的跨部门团队。",
+        "sourcePage": 26,
+        "sourceDoc": "IPD考试.pdf",
+        "sourceQuote": "RAT\n（需求分析团队）：按3条产品线+解决方案\n设置对应的RAT\nROBAM老板I你的AI烹饪伙伴\nPL-RAT/Solution-RAT主任\n开发质量管理&amp;161022\n开发质量管理&amp;161022\nRAT副主任\n执行秘书\n(RME)\n核心组\n工业设计\n技术预研\n智能产品\n系统工程师\nGTM代表\n市场代表\n电控代表\n代表\n代表\n服务/财经/工艺/品质/生\n(必须参会)\n产/采购/模具代表\n扩展组\nSPDT经理/PDT经理\n(按需参会）\n(紧急需求)\n杭州老板电器24108\n运作机制：\n定位：接受PL-IPMT领导，对产品线相关需求进行端到端管理（收集、分析、分发、实现、验证、跟踪、关闭）的跨部\n每月召开一到两次会议（可与IPMT会议合并召开）。如\n门团队。\n有紧急议题，按需召开\n主要职责：\n决议机制：RAT全体表决评审输出意见：\n1、负责本产品线端到端产品包需求管理；\n无争议：采纳、不采纳；分发策略、周期分类\n2.召开例会，对需求批量进行专业分析，包括解释、过滤、分类、排序等，必要时进行市场调研，最终给出关键要素评估意见，包括收益程度、\n有争议：逐级上升各IPMT（甚至IRB）\n风险程度、工作量、是否采纳等，并排列出优先级，形成市场需求包或待定的需求列表；\n无争议是指全体评审成员2/3意见一致。\n3.根据例会的结论，将市场需求包传递到RDT、CDT、PDT/TDT等相关团队进行后续处理；\nRAT主任一票否决权\n4.负责定期维护版本产品需求包，进行动态需求管理；\n5.定期审视RAT团队运作及需求测评指标情况，保证本团队高效、高质量的运作；\n新增需求管理工程师（RME）设在各产品线（每个产品\n6.对中长期需求进行定期讨论。\n线1人，兼职）、及规划本部内（专职1人）\n杭州老板电器241089王佛",
+        "chapter": "组织结构与角色",
+        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
+      }
+    ],
+    "createdAt": "2026-12-02T15:39:35.895Z"
+  },
+  {
     "id": "REC-MX64TD13-01VY",
     "userId": "u_leader",
     "mode": "practice",
@@ -124,977 +1921,6 @@
       }
     ],
     "createdAt": "2026-12-02T09:23:52.853Z"
-  },
-  {
-    "id": "REC-MX5X51VF-EIZA",
-    "userId": "u_chenligen",
-    "mode": "exam",
-    "examId": "EXAM-MX5FB19P-FCMD",
-    "source": "exam-official",
-    "sessionId": null,
-    "scores": {
-      "single": 2,
-      "multiple": 2,
-      "judge": 2,
-      "fill": 2
-    },
-    "perScore": 2,
-    "score": 0,
-    "fullScore": 100,
-    "daily": false,
-    "dailyKey": null,
-    "duration": 5,
-    "total": 1,
-    "right": 0,
-    "rate": 0,
-    "paperMeta": [
-      {
-        "qid": "Q0086",
-        "type": "single"
-      },
-      {
-        "qid": "GS0031",
-        "type": "single"
-      },
-      {
-        "qid": "Q0005",
-        "type": "single"
-      },
-      {
-        "qid": "Q0008",
-        "type": "single"
-      },
-      {
-        "qid": "Q0044",
-        "type": "single"
-      },
-      {
-        "qid": "GS0100",
-        "type": "single"
-      },
-      {
-        "qid": "Q0035",
-        "type": "single"
-      },
-      {
-        "qid": "GS0008",
-        "type": "single"
-      },
-      {
-        "qid": "GS0056",
-        "type": "single"
-      },
-      {
-        "qid": "GS0043",
-        "type": "single"
-      },
-      {
-        "qid": "Q0047",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0060",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0047",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0261",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0091",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0052",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0048",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0045",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0072",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0011",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0234",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0054",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0180",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0035",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0005",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0073",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0092",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0062",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0039",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0034",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0057",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0176",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0254",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0034",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0227",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0190",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0093",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0011",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0266",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0080",
-        "type": "judge"
-      },
-      {
-        "qid": "GF0179",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0024",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0073",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0032",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0288",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0304",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0170",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0094",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0286",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0301",
-        "type": "fill"
-      }
-    ],
-    "answers": [
-      {
-        "qid": "Q0086",
-        "question": "IPD 五个核心思想中的“核心思想1”是？",
-        "type": "single",
-        "score": 2,
-        "userAnswer": "D",
-        "correct": "A",
-        "right": false,
-        "explanation": "第10、11页：核心思想1——把产品开发作为投资来管理，从投资视角审视预期收益、成本、可行性。",
-        "sourcePage": 11,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "核心思想1：把产品开发当作投资管理\nROBAM老板1你的AI烹饪伙伴\n板电器24089王伟\n开发质量管理&amp;161022\n开发质量管理&amp;161022\n产品规划\n产品1开发\n从多个方案中选优\n产品N开发\n州老板电器2/1089王伟\n细化/设计/开发既定的选择\n开发质童理&amp;1\n开发质费管理&amp;1102\n从投资的视角审视预期收益、成本、可行性\n涉及的重要活动：\n089王伟\n市场分析\n产品规划\n产品开发\n决策\n生命周期\n杭州老板",
-        "chapter": "IPD核心思想",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      }
-    ],
-    "createdAt": "2026-12-02T09:23:41.115Z"
-  },
-  {
-    "id": "REC-MX5EV3O7-NKC7",
-    "userId": "u_wangwei",
-    "mode": "exam",
-    "examId": "EXAM-MWOC73CR-600Y",
-    "source": "exam-official",
-    "sessionId": null,
-    "scores": {
-      "single": 2,
-      "multiple": 2,
-      "judge": 2,
-      "fill": 2
-    },
-    "perScore": 2,
-    "score": 0,
-    "fullScore": 100,
-    "daily": false,
-    "dailyKey": null,
-    "duration": 14,
-    "total": 2,
-    "right": 0,
-    "rate": 0,
-    "paperMeta": [
-      {
-        "qid": "Q0035",
-        "type": "single"
-      },
-      {
-        "qid": "Q0002",
-        "type": "single"
-      },
-      {
-        "qid": "GS0123",
-        "type": "single"
-      },
-      {
-        "qid": "GS0181",
-        "type": "single"
-      },
-      {
-        "qid": "GS0171",
-        "type": "single"
-      },
-      {
-        "qid": "GS0108",
-        "type": "single"
-      },
-      {
-        "qid": "GS0077",
-        "type": "single"
-      },
-      {
-        "qid": "GS0013",
-        "type": "single"
-      },
-      {
-        "qid": "GS0074",
-        "type": "single"
-      },
-      {
-        "qid": "GS0173",
-        "type": "single"
-      },
-      {
-        "qid": "GM0028",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0004",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0060",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0078",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0067",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0076",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0101",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0046",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0095",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0209",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0092",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0068",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0019",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0014",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0047",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0021",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0080",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0075",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0053",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0027",
-        "type": "multiple"
-      },
-      {
-        "qid": "GJ0044",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0016",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0147",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0053",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0145",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0101",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0107",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0057",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0051",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0037",
-        "type": "judge"
-      },
-      {
-        "qid": "GF0124",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0142",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0098",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0157",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0141",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0023",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0172",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0169",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0062",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0039",
-        "type": "fill"
-      }
-    ],
-    "answers": [
-      {
-        "qid": "Q0035",
-        "question": "IRB 表决按什么次序进行？",
-        "type": "single",
-        "score": 2,
-        "userAnswer": "B",
-        "correct": "A",
-        "right": false,
-        "explanation": "第24页：表决方式按“不通过”>“重新定向”>“通过”的次序进行，由执行秘书现场统计票数，无弃权票。",
-        "sourcePage": 24,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "投资评审委员会\n（IRB）：技术与产品投资的最高决策机构\nROBAM老板|你的AI烹饪伙伴\nIRB主任\n(总裁)\n开发质管理&amp;161022\n开发质量管理&amp;161022\n副主任\n杭州老板\n(产品体系负责人)\n秘书\n（产品体系质量运营部长）\n成员\n烹饪全链路产品解\n技术体系负责人\n供应链体系负责人\n财务总监\n各产品线总经理\n销服体系负责人\n首席数字\n决方案规划本部长\n(3产品线）\n老板电\n运作机制：\n定位：在公司制定的总的战略方向指导下，以用户需求为导向，进行技术、产品和解\n￥8161022\n按月审视议题需求，季度例行召开会议，经主任确认可召开临时特别会议。\n决方案投资决策，对产品与解决方案的投资损益及商业成功负责。\n决策制度：表决制\n主要职责：\n表决权：实施按角色投票、每个角色一票的决策机制\n审批公司技术战略（SP）与年度技术规划（BP）；\n表决方式：采用举手表决制，按“不通过”&gt;“重新定向”&gt;“通过”的次序进行表决，由执行秘书现场统计\n审批各产品线与解决方案的战略（SP）与年度规划（BP）；\n票数；无弃权票\n审批公司各资源部门涉及到产品线的年度预算；\n决策规则：遵循少数服从多数的原则。\n审批重要的技术组合以及跨产品线技术投资，并按需进行跨产品线和解决方案的调\n任何决议的提交表决，都必须有3/4以上成员参会，否则会议另择期举行；\n配资源，审议重要的和产品相关的新产业、新领域投资决策；\n不能现场参会的委员，可线上参会，且有表决权；IRB秘书无表决权；\n审议批准、任命产品线IPMT成员；\n决议需获得全体有投票权人员2/3以上的赞成票，方可通过；\n对产品线产品线之间重大争议进行决策；\nIRB主任具有一票否决权；当决议未获得2/3以上的通过票时，IRB主任需对该事项不通过”或“重新定向”\n对各产品线与职能部门的争议进行仲裁、决策。\n杭州老\n进行决策。",
-        "chapter": "组织结构与角色",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "Q0002",
-        "question": "关于 IPD 的本质，下列说法正确的是？",
-        "type": "single",
-        "score": 2,
-        "userAnswer": "B",
-        "correct": "A",
-        "right": false,
-        "explanation": "第7页原文：“IPD 强调以市场需求作为产品开发的驱动力……IPD 的本质是实现客户需求的商业变现。”",
-        "sourcePage": 7,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "IPD\n是什么？\nROBAM老板你的AI烹饪伙伴\n28161022\n电器24089王伟\n28161022\n(Integrated Product Development,简称lPD），是一套先进的、\n集成产品开发\n成熟的研\n发管理思想、\n模式和方法。\nIPD=\nPACE\nIBM等的实践\n华为等公司的最佳实践\n老板电器的实际情\n杭州老板电\nProduct And Cycle-time Excellence,\n产品及生命周期优化法，是对业界最佳的产品开发模式的提炼和集成\n开发质费管理&amp;161022\nIPD强调以市场需求作为产品开发的驱动力，将产品开发作为一项投资进行管理。IPD的本质是实\n现客户需求的商业变现\n杭州老",
-        "chapter": "术语与总览",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      }
-    ],
-    "createdAt": "2026-12-02T00:52:03.799Z"
-  },
-  {
-    "id": "REC-MX5EUL7C-K7C4",
-    "userId": "u_wangwei",
-    "mode": "exam",
-    "examId": "EXAM-MWOC73CR-600Y",
-    "source": "exam-official",
-    "sessionId": null,
-    "scores": {
-      "single": 2,
-      "multiple": 2,
-      "judge": 2,
-      "fill": 2
-    },
-    "perScore": 2,
-    "score": 0,
-    "fullScore": 100,
-    "daily": false,
-    "dailyKey": null,
-    "duration": 2,
-    "total": 0,
-    "right": 0,
-    "rate": 0,
-    "paperMeta": [
-      {
-        "qid": "Q0008",
-        "type": "single"
-      },
-      {
-        "qid": "GS0162",
-        "type": "single"
-      },
-      {
-        "qid": "GS0183",
-        "type": "single"
-      },
-      {
-        "qid": "Q0216",
-        "type": "single"
-      },
-      {
-        "qid": "Q0198",
-        "type": "single"
-      },
-      {
-        "qid": "GS0142",
-        "type": "single"
-      },
-      {
-        "qid": "GS0137",
-        "type": "single"
-      },
-      {
-        "qid": "GS0008",
-        "type": "single"
-      },
-      {
-        "qid": "Q0068",
-        "type": "single"
-      },
-      {
-        "qid": "GS0078",
-        "type": "single"
-      },
-      {
-        "qid": "Q0067",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0033",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0046",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0019",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0071",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0093",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0020",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0020",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0092",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0042",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0024",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0049",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0017",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0070",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0079",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0044",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0077",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0234",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0016",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0001",
-        "type": "multiple"
-      },
-      {
-        "qid": "GJ0167",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0151",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0126",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0132",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0018",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0070",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0162",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0108",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0116",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0185",
-        "type": "judge"
-      },
-      {
-        "qid": "GF0087",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0067",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0127",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0205",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0011",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0309",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0299",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0130",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0076",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0176",
-        "type": "fill"
-      }
-    ],
-    "answers": [],
-    "createdAt": "2026-12-02T00:51:39.864Z"
-  },
-  {
-    "id": "REC-MX5EP3RO-1EKN",
-    "userId": "u_wangwei",
-    "mode": "exam",
-    "examId": null,
-    "source": "exam-random",
-    "sessionId": null,
-    "scores": {
-      "single": 2,
-      "multiple": 2,
-      "judge": 2,
-      "fill": 2
-    },
-    "perScore": 2,
-    "score": 0,
-    "fullScore": 100,
-    "daily": false,
-    "dailyKey": null,
-    "duration": 8,
-    "total": 1,
-    "right": 0,
-    "rate": 0,
-    "paperMeta": [
-      {
-        "qid": "Q0106",
-        "type": "single"
-      },
-      {
-        "qid": "GS0091",
-        "type": "single"
-      },
-      {
-        "qid": "Q0065",
-        "type": "single"
-      },
-      {
-        "qid": "Q0235",
-        "type": "single"
-      },
-      {
-        "qid": "GS0168",
-        "type": "single"
-      },
-      {
-        "qid": "GS0034",
-        "type": "single"
-      },
-      {
-        "qid": "GS0200",
-        "type": "single"
-      },
-      {
-        "qid": "Q0088",
-        "type": "single"
-      },
-      {
-        "qid": "GS0031",
-        "type": "single"
-      },
-      {
-        "qid": "GS0145",
-        "type": "single"
-      },
-      {
-        "qid": "Q0182",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0067",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0074",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0054",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0240",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0234",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0016",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0078",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0023",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0051",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0058",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0060",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0013",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0084",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0064",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0255",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0039",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0201",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0017",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0076",
-        "type": "multiple"
-      },
-      {
-        "qid": "GJ0155",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0022",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0112",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0105",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0050",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0016",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0091",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0120",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0146",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0084",
-        "type": "judge"
-      },
-      {
-        "qid": "GF0038",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0295",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0285",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0163",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0300",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0271",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0278",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0007",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0088",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0062",
-        "type": "fill"
-      }
-    ],
-    "answers": [
-      {
-        "qid": "Q0106",
-        "question": "IRB（投资决策评审委员会/投资决策评审委员会）主任由谁担任？",
-        "type": "single",
-        "score": 2,
-        "userAnswer": "B",
-        "correct": "A",
-        "right": false,
-        "explanation": "第24页IRB组织架构：IRB主任（总裁）。注：PPT中IRB中文全称两处写法都存在（第3页“投资决策评审委员会”，第23/24/51页“投资决策评审委员会”），含义相同。",
-        "sourcePage": 24,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "投资评审委员会\n（IRB）：技术与产品投资的最高决策机构\nROBAM老板|你的AI烹饪伙伴\nIRB主任\n(总裁)\n开发质管理&amp;161022\n开发质量管理&amp;161022\n副主任\n杭州老板\n(产品体系负责人)\n秘书\n（产品体系质量运营部长）\n成员\n烹饪全链路产品解\n技术体系负责人\n供应链体系负责人\n财务总监\n各产品线总经理\n销服体系负责人\n首席数字\n决方案规划本部长\n(3产品线）\n老板电\n运作机制：\n定位：在公司制定的总的战略方向指导下，以用户需求为导向，进行技术、产品和解\n￥8161022\n按月审视议题需求，季度例行召开会议，经主任确认可召开临时特别会议。\n决方案投资决策，对产品与解决方案的投资损益及商业成功负责。\n决策制度：表决制\n主要职责：\n表决权：实施按角色投票、每个角色一票的决策机制\n审批公司技术战略（SP）与年度技术规划（BP）；\n表决方式：采用举手表决制，按“不通过”&gt;“重新定向”&gt;“通过”的次序进行表决，由执行秘书现场统计\n审批各产品线与解决方案的战略（SP）与年度规划（BP）；\n票数；无弃权票\n审批公司各资源部门涉及到产品线的年度预算；\n决策规则：遵循少数服从多数的原则。\n审批重要的技术组合以及跨产品线技术投资，并按需进行跨产品线和解决方案的调\n任何决议的提交表决，都必须有3/4以上成员参会，否则会议另择期举行；\n配资源，审议重要的和产品相关的新产业、新领域投资决策；\n不能现场参会的委员，可线上参会，且有表决权；IRB秘书无表决权；\n审议批准、任命产品线IPMT成员；\n决议需获得全体有投票权人员2/3以上的赞成票，方可通过；\n对产品线产品线之间重大争议进行决策；\nIRB主任具有一票否决权；当决议未获得2/3以上的通过票时，IRB主任需对该事项不通过”或“重新定向”\n对各产品线与职能部门的争议进行仲裁、决策。\n杭州老\n进行决策。",
-        "chapter": "组织结构与角色",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      }
-    ],
-    "createdAt": "2026-12-02T00:47:23.988Z"
   },
   {
     "id": "REC-MX4CPO4G-Q6LI",
@@ -3231,294 +4057,6 @@
     "source": "chapter"
   },
   {
-    "id": "REC-MWOK1ILD-6G91",
-    "userId": "u_wangwei",
-    "mode": "exam",
-    "examId": null,
-    "daily": false,
-    "dailyKey": null,
-    "duration": 85,
-    "total": 5,
-    "right": 1,
-    "rate": 20,
-    "paperMeta": [
-      {
-        "qid": "GS0092",
-        "type": "single"
-      },
-      {
-        "qid": "Q0194",
-        "type": "single"
-      },
-      {
-        "qid": "GS0132",
-        "type": "single"
-      },
-      {
-        "qid": "Q0040",
-        "type": "single"
-      },
-      {
-        "qid": "GS0053",
-        "type": "single"
-      },
-      {
-        "qid": "GS0126",
-        "type": "single"
-      },
-      {
-        "qid": "Q0093",
-        "type": "single"
-      },
-      {
-        "qid": "GS0157",
-        "type": "single"
-      },
-      {
-        "qid": "Q0245",
-        "type": "single"
-      },
-      {
-        "qid": "GS0080",
-        "type": "single"
-      },
-      {
-        "qid": "GM0095",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0110",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0065",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0066",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0047",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0013",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0070",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0205",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0025",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0092",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0067",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0051",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0084",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0049",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0054",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0068",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0017",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0247",
-        "type": "multiple"
-      },
-      {
-        "qid": "Q0052",
-        "type": "multiple"
-      },
-      {
-        "qid": "GM0072",
-        "type": "multiple"
-      },
-      {
-        "qid": "GJ0053",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0071",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0024",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0063",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0238",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0254",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0161",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0183",
-        "type": "judge"
-      },
-      {
-        "qid": "Q0157",
-        "type": "judge"
-      },
-      {
-        "qid": "GJ0084",
-        "type": "judge"
-      },
-      {
-        "qid": "GF0132",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0278",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0306",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0029",
-        "type": "fill"
-      },
-      {
-        "qid": "Q0290",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0103",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0194",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0061",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0178",
-        "type": "fill"
-      },
-      {
-        "qid": "GF0192",
-        "type": "fill"
-      }
-    ],
-    "answers": [
-      {
-        "qid": "GS0092",
-        "question": "以下哪一项不属于跨部门执行团队？",
-        "type": "single",
-        "userAnswer": "D",
-        "correct": "B",
-        "right": false,
-        "explanation": "第23页：跨部门执行团队包括 RAT 需求分析团队、RDT 路标开发团队、CDT 概念开发团队、PDT 产品开发团队、LMT 生命周期管理团队；“支撑与使能体系”不在其中。",
-        "sourcePage": 23,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第23页课件：第23页：跨部门执行团队包括 RAT 需求分析团队、RDT 路标开发团队、CDT 概念开发团队、PDT 产品开发团队、LMT 生命周期管理团队；“支撑与使能体系”不在其中。",
-        "chapter": "组织结构与角色",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "Q0194",
-        "question": "IPMS 2.0 的上市团队由多少个专业角色组成？",
-        "type": "single",
-        "userAnswer": "D",
-        "correct": "A",
-        "right": false,
-        "explanation": "第60页：IPMS2.0团队组织形式为“以14个专业角色组成的上市团队”（IPMS1.0以职能型组织定义团队，跨部门协作弱）。",
-        "sourcePage": 60,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "IPMS2.0变化细则\nROBAM老板你的AI烹饪伙伴\n原电器24089王伟\nIPMS1.0\nIPMS2.0\n（2023.09-2025.7）\n流程节点范围\n合并GR1、GR2节点至IPD3.0；\n流程执行从立项GR1到产品上市准备度GR5\nIPMS2.0从操盘策略GR3到考核期复盘GR7A节点\n与IPD互锁\nGR点评审结论输入至IPMT团队；\nIPMS1.0与IPD在全流程环节上未互锁，流程脱节\nGR4输入至EDCP，GR5输入至ADCP\n团队组织形式\n以职能型组织定义团队，跨部门协作弱\n以14个专业角色组成的上市团队\nGR评审机制\n由GR评审组组长及各专业领域专家组成评审组：\n由各部门长参加，非专业领域专家评审\n杭州老板电器241089王伟\n集体决策方式投票表决\n关键节点\n产品上市：TR6后即对外发布，无专业评审决策环节；\n产品上市：TR6&amp;GR5输入ADCP决策，通过后一周内发布；\n（产品上市点&amp;考核期）\n考核期：按OA发布时间，可任意选择，缺乏统一标准\n考核期：ADCP通过后次月始，连续9个月为销量目标考核期\n指标体系\n上市团队成员绩效绑定产品项目，含销量/利润率/市占率/满意\nIPMS1.0未建立团队指标体系，缺乏量化考核\n度/声量/预测准确率/交付成功率/费用效率等9项指标\nIT信息化支撑\nIPMS核心里程碑在线化交付，GR评审线上留痕\nIPMS1.0未建立IT信息化流程支撑\n杭州老板电器241Q89王伟",
-        "chapter": "决策评审DCP",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。 决策类题目记住：DCP 是决策评审，TR 是技术评审，二者别混。"
-      },
-      {
-        "qid": "GS0132",
-        "question": "就“决议规则：任何决议的提交表决”这一内容，下列哪项说法符合 IPD 课件原文？",
-        "type": "single",
-        "userAnswer": "D",
-        "correct": "A",
-        "right": false,
-        "explanation": "第24页课件：IRB 决议规则：任何决议的提交表决，都必须有 3/4 以上成员参会，否则会议另择期举行。",
-        "sourcePage": 24,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第24页课件原文",
-        "chapter": "组织结构与角色",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "GS0053",
-        "question": "“GTM 评审”对应的英文缩写是？",
-        "type": "single",
-        "userAnswer": "B",
-        "correct": "C",
-        "right": false,
-        "explanation": "第33页术语表：GR = GTM Review = GTM 评审。",
-        "sourcePage": 33,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第33页课件：第33页术语表：GR = GTM Review = GTM 评审。",
-        "chapter": "组织结构与角色",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "Q0093",
-        "question": "老板电器 IPD 发展历程的“一阶段（引入内化）”对应时间是？",
-        "type": "single",
-        "userAnswer": "A",
-        "correct": "A",
-        "right": true,
-        "explanation": "第17页：1）2006~2016引入内化阶段，提升单品类多SKU商业决策能力，实现IPD从无到有。",
-        "sourcePage": 17,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "经过近20年发展，IPD已进入3.0时代\nROBAM老板1你的AI烹饪伙伴\n089王伟\n公司IPD流程自2006年引入开始，发展至今，可以大致分为以下几个阶段：\n开发质翼管理&amp;16机之\n1）2006~2016，引入内化阶段。以提升单品类多SKU商业决策能力为初衷，实现了IPD从无到有，也促进公司业绩快速增长。\n2) 2\n2017~2024，下沉细化阶段。细化TR评审运作，引入敏捷子流程等，为公司技术体系基础建设扎牢根基。\n3）2025~2030，融通归化阶段。将以强化用户导向为宗旨，融合多职能专业性，自顶向下逐级实现按流程赋予组织权力，实现公司多\n职能组织围绕产品商业成功为经营决策主线，为各职能组织专注于专业能力建设腾挪发展空间。\n多产品线\n从无到有，多个SKU并行\n多品类运营\n回归商业成功\n241089王伟\nIPD三阶胶\nIPD一阶段（引入内化）\nIPD二阶段（下沉细化）\n杭州老权电器\n（融通归化）\n开发质量管理8161022\n增加启动阶段\n引入\n试运行\n第一期迭代\n第二期迭代\n增加TR7评审\n引入敏捷子流程\n组建产品线\n取消TR2评审\n引入IPMS\n全面优化IPD\nCDCP评审\n流程/跨部门\n团队\n241089\n2016年2017年\n2006年\n2007年\n2009年\n2013年\n2018年\n2023年\n2025年",
-        "chapter": "IPD核心思想",
-        "tip": "答对了。保持节奏，下一题。"
-      }
-    ],
-    "createdAt": "2026-11-20T05:44:56.161Z",
-    "source": "exam"
-  },
-  {
     "id": "REC-MWOJ8IKK-IT2S",
     "userId": "u_wangwei",
     "mode": "practice",
@@ -3546,365 +4084,6 @@
     ],
     "createdAt": "2026-11-20T05:22:23.108Z",
     "source": "chapter"
-  },
-  {
-    "id": "REC-MWOIXIFP-WQKU",
-    "userId": "u_wangwei",
-    "mode": "exam",
-    "examId": null,
-    "duration": 60,
-    "total": 13,
-    "right": 3,
-    "rate": 23,
-    "answers": [
-      {
-        "qid": "Q0134",
-        "question": "如果 xR 评审组对 IPMT 决议有异议，应如何处理？",
-        "type": "single",
-        "userAnswer": "A",
-        "correct": "A",
-        "right": true,
-        "explanation": "第35页：xR评审组对IPMT决议有异议，可推动上IRB仲裁。",
-        "sourcePage": 35,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "IPMT关系\nXR评审组与PDT团队、\n（及流程）\nROBAM老板1你的AI烹饪伙伴\n9王伟\n重新定向\n重走一遍流程（PDT团队自\n项目\nIPMT\n评-XR评审-DCP决策）/触发\n开发质餐管理&amp;161022\n终止\n开发质管理&amp;161022\n衣板电器24089\n项目变更（PCR）\n不通过\n杭州\nDCP决策\n通过\n（无遗留问题，或遗留问题\n解决没有任何风险、且短时\n间内可解决）\n认同kR评审\n不认同xR评审结论，\n结论，且后\n可上升到IPMT决策\n面有DCP点\n（临时DCP）\nPDT经理\n089\n组织与协调xR评审\n认同xR评审，\n进入\n且后面无DCP点\n并获取评审意见\n+SE\n杭州艺板电司\n322\n通过\n开发质费管理&amp;161\n开发质费管理&amp;161022\n（无遗留问题，\n或遗留问题\n解决没有任何风险、且短时\n备注:\n间内可解决)\nxR评审组\n1、在xR评审操作指导书里，建立xR（专业领域评审）的准入标\n专业领域\n带风险通过，结论同\n方案评审\n步给SE（有遗留问题，\n(如TRG、GR评\n且解决有较大风险)\n准（包含符合国标、法律法规等要求），未满足准入标准的，不\n审组等)\n得进入xR评审流程\n整改完成后，发\n重新评审，结论\n给有评审异议的\n241089\n2、如xR评审结论为不符合企标、国标等情况下，产品设计方案\n同步给SE\n专家确认，并将\nPDT团队\n专业领域\n（风险特别大）\n方案整改\n结论同步给SE\n方案输出\n必须整改并重新上会评审；PDT不可以既当运动员又当裁判员\n可触发PCR\n杭州老",
-        "chapter": "组织结构与角色",
-        "tip": "答对了。保持节奏，下一题。"
-      },
-      {
-        "qid": "Q0260",
-        "question": "IPD 流程全景图中，发布→生命周期的分界点对应的决策点是？",
-        "type": "single",
-        "userAnswer": "C",
-        "correct": "B",
-        "right": false,
-        "explanation": "第21页流程全景：发布到生命周期的分界点是 GA（General Availability=一般可获得性），之后进入 LMT 生命周期管理阶段。",
-        "sourcePage": 21,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "从路标开发到生命周期管理全流程概述\nROBAM老板|你的AI烹饪伙伴\n8161022\n理2161022\n定年度\n规划季\n定需求\n定概念\n定项目\n定方案/工艺样机/\n开发\n持续销售\n规划\n/外观\n任务书\n/计划\n杭州老板电器24089王伟\n度刷新\n产品验证/上市准备\n/退市\n决策团队\nIPMT!\nIRB\nIPMT\nRDT\n执行团队\nCDT\nPDT\nLMT\n规划方案\n决策评审\n季度刷新\n需求与外观\n-★\n立项\n决策(CDCP)\n决策\nIPMT审核\nIPMT\n★--★\nIRB批准\nEDCP\nADCP\nPDCP\nGA\n(可选)\n杭州老板电器241089王伟，\n生命\n开发\n验证\n概念\n计划\n周期\n路标\nCharter任务书\nTR5\nTR6\nTR4\nTR3;\nTR7\nTR1\nCDR3\nCDR2\nCDR1\n产品组合\n规划方向与\n评审,\n内容框架评审\n杭州老板电器241089王",
-        "chapter": "组织结构与角色",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "Q0207",
-        "question": "上市团队组建后、产品发布前，例会机制是怎样的？",
-        "type": "single",
-        "userAnswer": "A",
-        "correct": "A",
-        "right": true,
-        "explanation": "第67页：上市团队组建后、产品发布前，可周度召开上市团队例会共识和解决各类问题，紧急议题可召开临时会议。",
-        "sourcePage": 67,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "上市团队的协作\nROBAM老板|你的AI烹饪伙伴\nM89王伟\n产品上市WBS\n示例\n项目等级\n工时\n交付物类\n任务节点\n时效 (天)\n交付物名称\n任务主负责人\n16\n上市探盘团队任命书\n发布上市探盘团队任命书\nGTM代表\n上市项目任务书、产品基础信息资料包、产品FABE、产\nword.\n协作机制\n24\n组织项目启动会\nexcel\nGTM代表\n品上市WBS\n24\n输出项目运行质量指导意见\nMQA代表\n56\nGTM代表\n制定产品操盘方向\n总体操盘方向-GR3\n1．上市团队组建后、产品发布\n40\n产品沟通策略Brief、产品传播策略Brief\n下发产品沟通及传播策路Brief\n品类内容代表\n前，可周度召开上市团队例\n21\n输出产品沟通及传播策路V1.0\n168\n产品沟通及传播策路V1.0\nppt\n品类内容代表\n会共识和解决各类问题，如\n16\n产品概念测试brief\n品类内容代表\n有紧急议题需求可召开临时\n240\n测试新品概念\n30\n089\n产品概念测试报告\n用户运营代表\n会议。对于上市团队内产\n56\nppt\n输出产品沟通及传播策略V2.0\n产品沟通及传播策路V2.0\n品类内容代表\n40\n渠道内容代表\n渠道内容传播策略\n争议的事项，可向GRi\n输出渠道内容传播策略\nppt\n11\n40\n输出并下发品牌campaignbrief\n品牌campaignBrief\n品牌内容代表\n提出上会申请。\n探盘\n12\n21\n输出品牌内容传播策略\n168\n品牌内容传播策略\nppt\n策略\n品牌内容代表\n制定\n13\n56\n公关代表\n输出公关传播Brief\n公关传播brief\n2.\n阶段\n团队成员以团队共识的《产\n14\n输出公关传播策路\n14\n112\n公关传播策略\nppt\n公关代表\n品上市WBS》为准开展项目\n15\n输出新品上市促销策略\n56\n新品上市促销策略\nppt\n促销代表\n协作。\n16\n输出新品上市服务策略\n56\n新品上市服务策略\nppt\n服务代表\n17\n10\n80\n开展新品调研(零售）\n产品终端人员信息反馈报告\n培训代表\n3.\n团队成员在各阶段提交至上\n18\n56\nPppt\n输出新品上市培训策略\n新品上市培训策略\n培训代表\n市团队的交付件需先经所属\n19\n32\n发布展柜及产品演示道具设计任务\n展柜及产品演示道具设计任务书\n道具及展柜代表\n部门负责人审批，所在职能\n26\n208\n20\n展柜概念方案、产品演示道具设计概念方案9\n输出展柜及产品演示道具概念方案\n道具及展柜代表\n40\n21\n输出站内付费推广策路 (电商）\n站内付费推广策略\n站内广告投放代表\nppt\n条线对所提交交付件的质量\n24\nMQA审核报告\n22\n32\nMQA代表\n输出QA审核报告\n负责。\n23\n32\n输出产品操盘策路\n总体操盘策路-GR3\nppt\nGTM代表\n24\nGR3评审表单\nexcel\n组织GR评审会\nGR评审组",
-        "chapter": "决策评审DCP",
-        "tip": "答对了。保持节奏，下一题。"
-      },
-      {
-        "qid": "Q0256",
-        "question": "壁画烟机案例中，样机经历多次变更后场景预留延至何时可以应用于拍摄？",
-        "type": "single",
-        "userAnswer": "D",
-        "correct": "C",
-        "right": false,
-        "explanation": "第69页壁画烟机案例：场景从2025年11月预留至2026年5月，样机经历多次变更（活动腔取消、机器宽度从900调整至1米、加入人感雷达等）终于确认下来。",
-        "sourcePage": 69,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "案例：变更的来源\nROBAM老板|你的AI烹饪伙伴\n杭州老板电器24089王伟\n上市团队的专业本职\n壁画烟机：拍摄场景搭建好，样机寄送至青岛安装后，被告\n知产品需要改动，拍摄推迟。场景从2025年11月预留至2026\n1．上市团队为支持上市成功而存在。随时识别市场变\n年5月，样机经历多次变更（活动腔取消，机器宽度从900调整\n化和产品竞争力是上市团队的专业本职，不要被动\n至1米，加入人感雷达等）终于确认下来，可以应用于拍摄。森\n博作为长期合作供应商，有自己固定的合作场地，该场地没有产\n接受变更。\n2.\n生多余的费用，如果是其他场地可能会产生高额费用..\n针对一些影响概念包装、物料制作等操盘事项的产\n品要素（如外观屏幕颜色），上市团队需要有每\n性，与PDT团队前置确认，减少变更。\n杭州老板电器241089王伟\n口小贝果D2U：因为前期确认的产品外观屏幕在后期产生了\n变更,\n导致视频拍出来色差严重，视频凡是露出面板的部分都\n需要重新贴图染，产生额外费用和不一致风险...\n口燃热：新品HT808-16原计划5月初TR6，上市物料已\n设计好。但渠道在TR6前夕变更需求，改为HT808-18，\n项目进度延后两个月以上，策划、物料等全部浪费..\n杭州老板电器241089",
-        "chapter": "决策评审DCP",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。 决策类题目记住：DCP 是决策评审，TR 是技术评审，二者别混。"
-      },
-      {
-        "qid": "GS0002",
-        "question": "IPD 术语中，“IPMS”对应的中文全称是？",
-        "type": "single",
-        "userAnswer": "C",
-        "correct": "C",
-        "right": true,
-        "explanation": "第3页术语表：IPMS = Integrated Product Marketing and Sales & Service = 集成产品营销服。",
-        "sourcePage": 3,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第3页课件：第3页术语表：IPMS = Integrated Product Marketing and Sales & Service = 集成产品营销服。",
-        "chapter": "术语与总览",
-        "tip": "答对了。保持节奏，下一题。"
-      },
-      {
-        "qid": "GS0171",
-        "question": "就“评审异议处理：IPMT 和 ”这一内容，下列哪项说法符合 IPD 课件原文？",
-        "type": "single",
-        "userAnswer": "C",
-        "correct": "D",
-        "right": false,
-        "explanation": "第85页课件：GR 评审异议处理：IPMT 和 PDT 经理对 GR 评审决议的反馈周期为一周，若有异议可责成重新评审；各职能部门若有异议可向 GR 评审组发起申诉，必要时上诉至 IPMT/IRB 决议。",
-        "sourcePage": 85,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第85页课件原文",
-        "chapter": "综合与案例",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "Q0069",
-        "question": "EOX 包含以下哪些停止动作？",
-        "type": "single",
-        "userAnswer": "B",
-        "correct": "A",
-        "right": false,
-        "explanation": "第4页：EOX包含停止销售（EOM）、停止生产（EOP）、停止服务与支持（EOS）。",
-        "sourcePage": 4,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "术语与定义\n(续1)\nROBAM老板你的AI烹饪伙伴\n24089王伟\n术语\n英文全称\n中文全称\n名词解释\nDCP\nDecisionCheckPoint\n决策评审点\n决定是否给项目投入相应资源的评审点。\nCDCP\nConcept Decision Checkpoint\n需求及外观决策评审主要是产品需求及外观设计决策评审。\nPDT向IPMT展示最终的业务计划以及决策合同，由IPMT来做出不通过、重新定向、通过的决策，决策\nPDCP\nPlanDecisionCheckPoint\n计划决策评审点\n合同代表了IPMT承诺每个主要部门都将支持项目以及给PDT必要的资源。\nEDCP\nEarlyDecisionCheckPoint\n早期销售决策评审点针对要早期销售的产品，在TR5评审后，开展早期销售决策评审。\nAvailabilityDecisionCheck\nADCP\n可获得性决策评审点确认产品是否具备批量生产和市场交付的条件，是产品正式上市前的最终决策关口。\nPoint\nP&lt;R\nProjectChangeRequest\n项目变更请求\n是IPD流程中用于正式提出、评估和批准项目变更的标准化文档。\nGA\nGeneral Availability\n一般可获得性\n是产品可以批量交付给用户的时间点。\nEOX\n停止销售（EOM）、停止生产（EOP）、停止服务与支持（EOS)\nTR：技术评审点，评审者按照规范的步骤对需求、规格、设计或其他技术文档进行仔细地检查，以找\n出和消除其中的缺陷。\nSTR：软件技术评审，主要为软件需求及研发计划评审、UI交互模拟评审、敏捷项目验证评审与回顾。\nxR\nx Review\n各领域专业评审点\nGR：产品走向市场准备度评估，是产品上市的综合评审节点，确保产品在技术、生产、市场、供应链\n等方面完全具备商业化条件。\nCDR：Charter开发评审（CharterDevelopmentReview），市场差距和价值、产品包需求、外观设\n计评审执行策略评审。",
-        "chapter": "术语与总览",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "GS0150",
-        "question": "就“平衡计分卡“内部运营维度”描”这一内容，下列哪项说法符合 IPD 课件原文？",
-        "type": "single",
-        "userAnswer": "A",
-        "correct": "D",
-        "right": false,
-        "explanation": "第47页课件：平衡计分卡“内部运营维度”描述组织的关键内部流程，通常包含时间、质量、成本、风险管理等方面的指标。",
-        "sourcePage": 47,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第47页课件原文",
-        "chapter": "流程与阶段门禁",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "Q0006",
-        "question": "ADCP（可获得性决策评审点）的定位是？",
-        "type": "single",
-        "userAnswer": "A",
-        "correct": "B",
-        "right": false,
-        "explanation": "第4页：ADCP = Availability Decision Checkpoint = 可获得性决策评审点，确认产品是否具备批量生产和市场交付条件，是产品正式上市前的最终决策关口。",
-        "sourcePage": 4,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "术语与定义\n(续1)\nROBAM老板你的AI烹饪伙伴\n24089王伟\n术语\n英文全称\n中文全称\n名词解释\nDCP\nDecisionCheckPoint\n决策评审点\n决定是否给项目投入相应资源的评审点。\nCDCP\nConcept Decision Checkpoint\n需求及外观决策评审主要是产品需求及外观设计决策评审。\nPDT向IPMT展示最终的业务计划以及决策合同，由IPMT来做出不通过、重新定向、通过的决策，决策\nPDCP\nPlanDecisionCheckPoint\n计划决策评审点\n合同代表了IPMT承诺每个主要部门都将支持项目以及给PDT必要的资源。\nEDCP\nEarlyDecisionCheckPoint\n早期销售决策评审点针对要早期销售的产品，在TR5评审后，开展早期销售决策评审。\nAvailabilityDecisionCheck\nADCP\n可获得性决策评审点确认产品是否具备批量生产和市场交付的条件，是产品正式上市前的最终决策关口。\nPoint\nP&lt;R\nProjectChangeRequest\n项目变更请求\n是IPD流程中用于正式提出、评估和批准项目变更的标准化文档。\nGA\nGeneral Availability\n一般可获得性\n是产品可以批量交付给用户的时间点。\nEOX\n停止销售（EOM）、停止生产（EOP）、停止服务与支持（EOS)\nTR：技术评审点，评审者按照规范的步骤对需求、规格、设计或其他技术文档进行仔细地检查，以找\n出和消除其中的缺陷。\nSTR：软件技术评审，主要为软件需求及研发计划评审、UI交互模拟评审、敏捷项目验证评审与回顾。\nxR\nx Review\n各领域专业评审点\nGR：产品走向市场准备度评估，是产品上市的综合评审节点，确保产品在技术、生产、市场、供应链\n等方面完全具备商业化条件。\nCDR：Charter开发评审（CharterDevelopmentReview），市场差距和价值、产品包需求、外观设\n计评审执行策略评审。",
-        "chapter": "术语与总览",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "GS0026",
-        "question": "IPD 术语中，“KOC”对应的中文全称是？",
-        "type": "single",
-        "userAnswer": "B",
-        "correct": "D",
-        "right": false,
-        "explanation": "第53页术语表：KOC = Key Opinion Consumer = 关键意见消费者。",
-        "sourcePage": 53,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第53页课件：第53页术语表：KOC = Key Opinion Consumer = 关键意见消费者。",
-        "chapter": "流程与阶段门禁",
-        "tip": "单选技巧：先排除明显错误的选项（如把 IPD/IPMS/IRB 缩写混淆的），再在剩余项中找关键词。"
-      },
-      {
-        "qid": "GM0090",
-        "question": "以下关于流程阶段门禁的描述，符合 IPD 要求的有哪些？（多选）",
-        "type": "multiple",
-        "userAnswer": "A",
-        "correct": [
-          "E",
-          "C",
-          "B"
-        ],
-        "right": false,
-        "explanation": "依据课件原文：项目等级定义的解释权在项目管理科（资料来源《IPD运行管理制度》）；IPD“引入内化阶段（2006~2016）”提升了单品类多SKU的商业决策能力，促进公司业绩快速增长；上市团队是 PDT 团队的扩展团队，GTM 代表是上市团队的 leader，统筹新品上市的全流程管理。",
-        "sourcePage": 39,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第39页课件原文",
-        "chapter": "流程与阶段门禁",
-        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
-      },
-      {
-        "qid": "GM0062",
-        "question": "下列哪些说法准确描述了技术评审？（多选（依据课件原文））",
-        "type": "multiple",
-        "userAnswer": "C",
-        "correct": [
-          "D",
-          "A"
-        ],
-        "right": false,
-        "explanation": "依据课件原文：下沉细化阶段干的事包括细化TR评审运作、引入敏捷子流程、引入IPMS、增加TR7评审、取消TR2评审、CDCP评审、增加启动阶段等；组建产品线”属于第三阶段融通归化，不在下沉细化。",
-        "sourcePage": 17,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第17页课件原文",
-        "chapter": "IPD核心思想",
-        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
-      },
-      {
-        "qid": "GM0052",
-        "question": "就团队角色职责而言，以下表述正确的有哪些？（多选（请多选））",
-        "type": "multiple",
-        "userAnswer": "C",
-        "correct": [
-          "E",
-          "C",
-          "D"
-        ],
-        "right": false,
-        "explanation": "依据课件原文：WBS=Work Breakdown Structure=工作分解结构，是对项目团队为实现项目目标创建所需可交付成果而需实施的全部工作范围的层级分解；3/4/5 级项目原则上不得低于财务参考值，品类总的毛利率不得低于财务参考指标；IRB 运作机制：任何决议的提交表决，都必须有 3/4 以上成员参会，否则会议另择期举行。",
-        "sourcePage": 5,
-        "sourceDoc": "IPD考试.pdf",
-        "sourceQuote": "第5页课件原文",
-        "chapter": "术语与总览",
-        "tip": "多选技巧：IPD 中「角色职责」「流程阶段」「DCP 决策点」是多选高频区，逐项判断不要凭印象。"
-      }
-    ],
-    "createdAt": "2026-11-20T05:13:49.717Z",
-    "paperMeta": [
-      {
-        "type": "single"
-      },
-      {
-        "type": "single"
-      },
-      {
-        "type": "single"
-      },
-      {
-        "type": "single"
-      },
-      {
-        "type": "single"
-      },
-      {
-        "type": "single"
-      },
-      {
-        "type": "single"
-      },
-      {
-        "type": "single"
-      },
-      {
-        "type": "single"
-      },
-      {
-        "type": "single"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "multiple"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "judge"
-      },
-      {
-        "type": "fill"
-      },
-      {
-        "type": "fill"
-      },
-      {
-        "type": "fill"
-      },
-      {
-        "type": "fill"
-      },
-      {
-        "type": "fill"
-      },
-      {
-        "type": "fill"
-      },
-      {
-        "type": "fill"
-      },
-      {
-        "type": "fill"
-      },
-      {
-        "type": "fill"
-      },
-      {
-        "type": "fill"
-      }
-    ],
-    "source": "exam"
   },
   {
     "id": "REC-MWOIRAW4-50SQ",
@@ -4311,32 +4490,6 @@
     ],
     "createdAt": "2026-11-20T05:06:52.132Z",
     "source": "chapter"
-  },
-  {
-    "id": "REC-MWOAS92L-OBG6",
-    "userId": "u_wangwei",
-    "mode": "exam",
-    "examId": "EXAM-MWMVSQTB-WI11",
-    "duration": 2,
-    "total": 0,
-    "right": 0,
-    "rate": 0,
-    "answers": [],
-    "createdAt": "2026-11-20T01:25:47.373Z",
-    "source": "exam"
-  },
-  {
-    "id": "REC-MWOAS838-EJ4D",
-    "userId": "u_wangwei",
-    "mode": "exam",
-    "examId": "EXAM-MWMVSQTB-WI11",
-    "duration": 2,
-    "total": 0,
-    "right": 0,
-    "rate": 0,
-    "answers": [],
-    "createdAt": "2026-11-20T01:25:46.100Z",
-    "source": "exam"
   },
   {
     "id": "REC-MWOAE353-F4EI",
